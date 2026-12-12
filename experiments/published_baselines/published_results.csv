@@ -1,0 +1,4 @@
+evaluation,method,projects,cves,case_count,positive_class,precision,recall,f1,source
+REACT ASE 2024 Table 2,BinXray (ISSTA 2020),4,70,4156,vulnerable,0.51,0.96,0.67,https://qi-zhan.github.io/assets/pdf/ASE2024zq.pdf#page=8
+REACT ASE 2024 Table 2,PS3 (ICSE 2024),4,70,4156,vulnerable,0.75,0.93,0.83,https://qi-zhan.github.io/assets/pdf/ASE2024zq.pdf#page=8
+REACT ASE 2024 Table 2,REACT (ASE 2024),4,70,4156,vulnerable,0.88,0.98,0.93,https://qi-zhan.github.io/assets/pdf/ASE2024zq.pdf#page=8

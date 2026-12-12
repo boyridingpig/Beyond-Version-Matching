@@ -1,0 +1,13 @@
+reference_profiles,method,alerts,correct_closures,unsafe_closures,confirmed_unpatched,fixed_marked_unpatched,review
+Os/O1/O2,Our combined method,20,8,0,8,0,4
+Os,Our method (single-profile adaptation),20,6,0,2,0,12
+Os,TLSH (nearest reference),20,7,4,4,1,4
+Os/O1/O2,TLSH (nearest reference),20,8,0,8,0,4
+Os,ssdeep (nearest reference),20,2,2,0,0,16
+Os/O1/O2,ssdeep (nearest reference),20,8,0,8,0,4
+Os,"BinXray (Capstone, stripped)",20,4,0,5,1,10
+Os,"BinXray (Capstone, companion)",20,4,0,5,1,10
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",20,6,0,6,0,8
+single target-matched O1 or O2,"BinXray (Capstone, companion)",20,7,0,7,1,5
+Os/O1/O2,"BinXray (Capstone, stripped)",20,5,0,5,0,10
+Os/O1/O2,"BinXray (Capstone, companion)",20,6,0,6,1,7

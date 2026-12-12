@@ -1,0 +1,998 @@
+[
+  {
+    "sample_id": "42d6ff1e41e5",
+    "cve": "CVE-2022-23852",
+    "prediction": "Patched",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Patched",
+        "address": "0xb96c",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 4,
+          "witness_addresses": [
+            "0xb9d0",
+            "0xb9dc",
+            "0xba34",
+            "0xbb20"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "43e3032e28b0",
+    "cve": "CVE-2022-23852",
+    "prediction": "Patched",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Patched",
+        "address": "0xb8d4",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 4,
+          "witness_addresses": [
+            "0xb954",
+            "0xb954",
+            "0xb984",
+            "0xba8c"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "730014a4c634",
+    "cve": "CVE-2022-23852",
+    "prediction": "Patched",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Patched",
+        "address": "0xb8d4",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 4,
+          "witness_addresses": [
+            "0xb954",
+            "0xb954",
+            "0xb984",
+            "0xba8c"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "86c3ae4659a6",
+    "cve": "CVE-2022-23852",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Inconclusive",
+        "address": "0xb96c",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 3,
+          "witness_addresses": [
+            "0xb9d0",
+            "0xb9d8",
+            "0xba34",
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            "0xbb04"
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "bdb1c30cc28a",
+    "cve": "CVE-2022-23852",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Inconclusive",
+        "address": "0xb8d4",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 2,
+          "witness_addresses": [
+            null,
+            null,
+            "0xb984",
+            "0xba80"
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 2,
+          "witness_addresses": [
+            "0xb954",
+            "0xb954",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "d53f4f2d2516",
+    "cve": "CVE-2022-23852",
+    "prediction": "Patched",
+    "ref_before_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+    "ref_after_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "symbols": [
+      {
+        "symbol": "XML_GetBuffer",
+        "state": "Patched",
+        "address": "0xb96c",
+        "regions": 4,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 4,
+          "witness_addresses": [
+            "0xb9d0",
+            "0xb9dc",
+            "0xba34",
+            "0xbb20"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "493de722b8bd",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc594",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "98208c65ed6d",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc604",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 3,
+          "witness_addresses": [
+            "0xcce0",
+            null,
+            "0xe610",
+            "0xe628",
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "b4ab854c9133",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc610",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 3,
+          "witness_addresses": [
+            "0xccec",
+            null,
+            "0xe61c",
+            "0xe634",
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "b66699cc1834",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc604",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            "0xcce0",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 2,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            "0xe634",
+            "0xe638",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "ed85773a5be3",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc594",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            "0xdd40",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "eff3d4a7e54b",
+    "cve": "CVE-2022-23990",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+    "ref_after_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+    "symbols": [
+      {
+        "symbol": "doProlog",
+        "state": "Inconclusive",
+        "address": "0xc5a0",
+        "regions": 8,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            "0xdd4c",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "2b9323e8da7b",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "483536de20bc",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "68c66d6c08e2",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "6a07424d15fc",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "afca57f24af0",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "cb5878ec4404",
+    "cve": "CVE-2022-25315",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+    "ref_after_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+    "symbols": [
+      {
+        "symbol": "storeRawNames",
+        "state": "Inconclusive",
+        "reason": "target: expected one defined symbol, found 0"
+      }
+    ]
+  },
+  {
+    "sample_id": "0be6c276857f",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbcfc",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbd04",
+            "0xbd04",
+            "0xbd2c",
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            "0xbd10",
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "69bfbfd3ec1a",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbc6c",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbc74",
+            "0xbc74",
+            "0xbc9c",
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            "0xbc80",
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "d4d81320a5e5",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbcfc",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            null,
+            "0xbd2c",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "e0abc9dbe5fc",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbcfc",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            null,
+            "0xbd2c",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "f91bb813ed61",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbc6c",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            null,
+            "0xbc9c",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "fc73d19b2db9",
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_after_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0xbc6c",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            null,
+            "0xbc9c",
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "107e2cea9c67",
+    "cve": "CVE-2024-50602",
+    "prediction": "Patched",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Patched",
+        "address": "0xbf30",
+        "regions": 3,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbf30",
+            "0xbf38",
+            "0xbf64"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "12d9fbb17440",
+    "cve": "CVE-2024-50602",
+    "prediction": "Unpatched",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Unpatched",
+        "address": "0xbf18",
+        "regions": 3,
+        "old": {
+          "full": true,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbf18",
+            "0xbf18",
+            "0xbf40"
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "ordered old anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "12f0e25e304e",
+    "cve": "CVE-2024-50602",
+    "prediction": "Patched",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Patched",
+        "address": "0xbeb4",
+        "regions": 3,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": true,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbeb4",
+            "0xbebc",
+            "0xbee8"
+          ]
+        },
+        "reason": "ordered repair anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "5c0fdbd4ba9a",
+    "cve": "CVE-2024-50602",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Inconclusive",
+        "address": "0xbef4",
+        "regions": 3,
+        "old": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            "0xbf34",
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "sample_id": "9c70a0ef733c",
+    "cve": "CVE-2024-50602",
+    "prediction": "Unpatched",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Unpatched",
+        "address": "0xbe9c",
+        "regions": 3,
+        "old": {
+          "full": true,
+          "hits": 3,
+          "witness_addresses": [
+            "0xbe9c",
+            "0xbe9c",
+            "0xbec4"
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "ordered old anchors only"
+      }
+    ]
+  },
+  {
+    "sample_id": "dbd412535431",
+    "cve": "CVE-2024-50602",
+    "prediction": "Inconclusive",
+    "ref_before_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_after_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Inconclusive",
+        "address": "0xbf68",
+        "regions": 3,
+        "old": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            "0xbfa8",
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  }
+]

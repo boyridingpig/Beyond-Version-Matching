@@ -1,0 +1,63 @@
+{
+  "aaos_tag": "android-automotiveos-14.0.0_lts2",
+  "aaos_tagged_snapshot_tree": "f0e841891ac152ddd3e9db7552f5c905c10ffd3b",
+  "official_snapshot_import": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/ed7ede134401f09ef2fef1b1edcf789f35fee730",
+  "import_message": "Update VNDK snapshot v33 to build 10954093.\n\nTaken from branch android13-gsi.",
+  "original_import_elf_url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/ed7ede134401f09ef2fef1b1edcf789f35fee730/arm64/arch-arm64-armv8-a/shared/vndk-core/libexpat.so",
+  "original_import_elf_identical_to_tagged_elf": true,
+  "elf_sha256": "758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f",
+  "module_map_url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/ed7ede134401f09ef2fef1b1edcf789f35fee730/arm64/configs/module_paths.txt",
+  "module_map_entry": "libexpat.so external/expat",
+  "ci_target": "vndk",
+  "ci_build": "10954093",
+  "ci_build_info": "https://ci.android.com/builds/submitted/10954093/vndk/latest/raw/BUILD_INFO",
+  "ci_branch": "aosp-android13-gsi",
+  "ci_snapshot_archive_listed": "android-vndk-arm64.zip",
+  "ci_manifest": "https://ci.android.com/builds/submitted/10954093/vndk/latest/raw/manifest_10954093.xml",
+  "ci_manifest_sha256": "69c33aafbc83363df17462ef9971b09830d497f97172b02d2f9fbe1d9018e8cd",
+  "source_project": "platform/external/expat",
+  "source_revision": "b8e99589d7f6eb114331bd3808842c9fcb36db41",
+  "android_source_file": "https://android.googlesource.com/platform/external/expat/+/b8e99589d7f6eb114331bd3808842c9fcb36db41/lib/xmlparse.c",
+  "source_reference_tag": "R_2_4_6",
+  "source_reference_commit": "65a21f2b2a306d29b44e70264aca948aa0454219",
+  "source_reference_file": "https://github.com/libexpat/libexpat/blob/65a21f2b2a306d29b44e70264aca948aa0454219/expat/lib/xmlparse.c",
+  "entire_android_xmlparse_c_identical_to_upstream_reference": true,
+  "identical_source_file_sha256": "2df154c8bc82ccfba809f7303aa02f7626dc5f06ac9f9eb0b22a3e3f5a1603ae",
+  "case_checks": [
+    {
+      "cve": "CVE-2022-23852",
+      "function": "XML_GetBuffer",
+      "upstream_fix_ancestor_of_2_4_6": true
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "function": "doProlog",
+      "upstream_fix_ancestor_of_2_4_6": true
+    },
+    {
+      "cve": "CVE-2022-25315",
+      "function": "storeRawNames",
+      "upstream_fix_ancestor_of_2_4_6": true
+    },
+    {
+      "cve": "CVE-2024-45490",
+      "function": "XML_ParseBuffer",
+      "upstream_fix_ancestor_of_2_4_6": false,
+      "pinned_source_target_guard": "absent",
+      "upstream_fix_target_guard": "present",
+      "target_guard": "len < 0",
+      "function_sha256": "3fbeba940e66f4781154a16beb141cd8fb3d18064656b88583549b4e33384be2"
+    },
+    {
+      "cve": "CVE-2024-50602",
+      "function": "XML_StopParser",
+      "upstream_fix_ancestor_of_2_4_6": false,
+      "pinned_source_target_guard": "absent",
+      "upstream_fix_target_guard": "present",
+      "target_guard": "case XML_INITIALIZED:",
+      "function_sha256": "9cc8c225cbf516fd92998ec7fbbfbcbac086ef04d016e42e6a86753825b01279"
+    }
+  ],
+  "scope": "Independent source-level reference labels from AOSP import history, module mapping and the named build's exact manifest. Runtime exploitability was not tested.",
+  "archive_limit": "The build's original android-vndk-arm64.zip and multiple.intoto.jsonl returned HTTP 404 in this audit. The import ELF byte comparison is between two AOSP Git objects, not against the expired CI archive. No signed source-to-binary attestation was verified."
+}

@@ -1,0 +1,4 @@
+policy,eligible,false_alerts,false_alerts_closed,truly_unpatched,unpatched_incorrectly_closed,unpatched_confirmed,unresolved_open,total_open
+version,20,10,0,10,0,0,20,20
+version_metadata,20,10,0,10,0,0,20,20
+version_metadata_binary,20,10,4,10,0,2,14,16

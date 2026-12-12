@@ -1,0 +1,31 @@
+sample_id,cve,sha256,target_opt,mapped_reference_hunks,hunks_with_usable_fixed_templates,hunks_with_joint_target_support,old_site_veto,source_verdict,reason,state,candidate,original,combined
+0be6c276857f,CVE-2024-45490,81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851,O2,1,1,0,1,Inconclusive,old-side local counterevidence,A,1,Inconclusive,Inconclusive
+107e2cea9c67,CVE-2024-50602,d3d508e66acba906cf5a736bfba29c44c92aaa7550d5d0078ccee08566ea4427,O2,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,B,1,Patched,Patched
+12d9fbb17440,CVE-2024-50602,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,O2,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,A,1,Unpatched,Unpatched
+12f0e25e304e,CVE-2024-50602,583585df74756e7f8c988f22f4079637ea3c63c7ade0e99260bf58fced7ce83e,O1,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,B,1,Patched,Patched
+2b9323e8da7b,CVE-2022-25315,45f4b5319e8a22b2882437ef9292e0f3f679289af5cf3859bb236ad03e3e10cc,O1,0,0,0,0,Inconclusive,target function not localized,B,1,Inconclusive,Inconclusive
+42d6ff1e41e5,CVE-2022-23852,1fad6ff00dc8151132c1a013ec6b45469bf465c9ff7dd9e1a537a5e89feef630,O2,1,1,1,0,Patched,"all repair hunks supported by both references, no old-side counterevidence",B,1,Patched,Patched
+43e3032e28b0,CVE-2022-23852,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,O1,1,1,1,0,Patched,"all repair hunks supported by both references, no old-side counterevidence",C,0,Patched,Patched
+483536de20bc,CVE-2022-25315,b89d858a298ba6a903c12b84d1362f72d9bcfaf6c9bc7b6b98fa44e81d5ba101,O2,0,0,0,0,Inconclusive,target function not localized,C,0,Inconclusive,Inconclusive
+493de722b8bd,CVE-2022-23990,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,O1,2,1,0,0,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,A,1,Inconclusive,Inconclusive
+5c0fdbd4ba9a,CVE-2024-50602,3ffc168dae4c1240c9b3d2d60439b750d8b842207c4cb1d86ec0636b2ed2ed04,O1,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,C,0,Inconclusive,Inconclusive
+68c66d6c08e2,CVE-2022-25315,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,O2,0,0,0,0,Inconclusive,target function not localized,A,1,Inconclusive,Inconclusive
+69bfbfd3ec1a,CVE-2024-45490,f14a91ea82ebefcac961f646efd72261027b463d290f710afa63e1f7307769fe,O1,1,1,0,1,Inconclusive,old-side local counterevidence,A,1,Inconclusive,Inconclusive
+6a07424d15fc,CVE-2022-25315,7013ef328fdccc7dbacf7ffafd1da02b0baf1daa86aa5c557adbf9d208de9c6c,O1,0,0,0,0,Inconclusive,target function not localized,C,0,Inconclusive,Inconclusive
+730014a4c634,CVE-2022-23852,9ea0eaa08fa010e854fdac9d06a2ca6d31cd222edabf113e3bb4d35b69839f06,O1,1,1,1,0,Patched,"all repair hunks supported by both references, no old-side counterevidence",B,1,Patched,Patched
+86c3ae4659a6,CVE-2022-23852,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,O2,1,1,0,1,Inconclusive,old-side local counterevidence,A,1,Inconclusive,Inconclusive
+98208c65ed6d,CVE-2022-23990,9665e5cf125f5ccd93213fbe7b4f469fc6b303b943dadf14ff10a5a0bf93147d,O2,2,1,1,0,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,B,1,Inconclusive,Inconclusive
+9c70a0ef733c,CVE-2024-50602,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,O1,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,A,1,Unpatched,Unpatched
+afca57f24af0,CVE-2022-25315,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,O1,0,0,0,0,Inconclusive,target function not localized,A,1,Inconclusive,Inconclusive
+b4ab854c9133,CVE-2022-23990,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,O2,2,1,1,0,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,C,0,Inconclusive,Inconclusive
+b66699cc1834,CVE-2022-23990,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,O2,2,1,0,1,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,A,1,Inconclusive,Inconclusive
+bdb1c30cc28a,CVE-2022-23852,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,O1,1,1,0,1,Inconclusive,old-side local counterevidence,A,1,Inconclusive,Inconclusive
+cb5878ec4404,CVE-2022-25315,d44fcb386d2fc79a333cb73d0953f08ce8cc8a45c6de3dcee0c77daaf6db6712,O2,0,0,0,0,Inconclusive,target function not localized,B,1,Inconclusive,Inconclusive
+d4d81320a5e5,CVE-2024-45490,58d6f55c58a4abba79242859292bdd62aeb3b2837e2150da52b7d42ba0fcd1a1,O2,1,1,0,0,Inconclusive,not all repair hunks supported in target by both references,B,1,Inconclusive,Inconclusive
+d53f4f2d2516,CVE-2022-23852,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,O2,1,1,1,0,Patched,"all repair hunks supported by both references, no old-side counterevidence",C,0,Patched,Patched
+dbd412535431,CVE-2024-50602,c164ed823ce13cc3f86e77b4292c860d63f6542e740d2cecce42356571f5859e,O2,0,0,0,0,Inconclusive,reference cannot map all patch files or functions,C,0,Inconclusive,Inconclusive
+e0abc9dbe5fc,CVE-2024-45490,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,O2,1,1,0,0,Inconclusive,not all repair hunks supported in target by both references,C,0,Inconclusive,Inconclusive
+ed85773a5be3,CVE-2022-23990,0ed3b513eabfb9a4777c4a9905f636a799a93dd25331bf024b2cc3bb10102ace,O1,2,1,1,0,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,B,1,Inconclusive,Inconclusive
+eff3d4a7e54b,CVE-2022-23990,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,O1,2,1,1,0,Inconclusive,at least one repair hunk lacks distinctive mapped windows in both references,C,0,Inconclusive,Inconclusive
+f91bb813ed61,CVE-2024-45490,98c15c3fae799b875bacd6186786feacd69da2c28178cef9279685eb875da0ec,O1,1,1,0,0,Inconclusive,not all repair hunks supported in target by both references,B,1,Inconclusive,Inconclusive
+fc73d19b2db9,CVE-2024-45490,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,O1,1,1,0,0,Inconclusive,not all repair hunks supported in target by both references,C,0,Inconclusive,Inconclusive

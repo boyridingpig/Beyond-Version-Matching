@@ -1,0 +1,5 @@
+package,elf_sha256,tool,checker,component,match_kind,reported_version,agrees_with_embedded
+2.4.7-1ubuntu0.3,61635c7c58fe0cdae1abfdd67e6ef1f54d5d162c3a5e45465bede64ef3858e1f,cve-bin-tool 3.4,LibexpatChecker,libexpat,is,2.4.7,True
+2.4.7-1ubuntu0.4,5a9bfa7f02613a439b574933a65b28ba5e249c2c1c2349bbbc945edc0021862d,cve-bin-tool 3.4,LibexpatChecker,libexpat,is,2.4.7,True
+2.4.7-1ubuntu0.5,91308a7b13f2d71ae49c7c284d1e5fa12ea017389982f188144e53a766530695,cve-bin-tool 3.4,LibexpatChecker,libexpat,is,2.4.7,True
+2.4.7-1ubuntu0.9,683e2e41db14581194bf1f6616e95a8f02cd4ab599f0fba807e46325ec01d21f,cve-bin-tool 3.4,LibexpatChecker,libexpat,is,2.4.7,True

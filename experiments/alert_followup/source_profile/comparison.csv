@@ -1,0 +1,4 @@
+scope,n,unique_artifacts,version_alerts,originally_waiting,backported,originally_closed,new_backport_closures,unpatched,wrongly_closed
+all,30,22,20,14,10,4,0,10,0
+no direct identity,14,12,4,4,2,0,0,2,0
+no direct or whole function identity,10,10,4,4,2,0,0,2,0

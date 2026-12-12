@@ -1,0 +1,557 @@
+{
+ "CVE-2022-23852:Os:pre": {
+  "reference_sha256": "affc2843da3078b77de77d53b36f34d8075bec4d011f273aebc77e9ae728844f",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2069,
+     2070
+    ],
+    "instruction_indices": [
+     47
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23852:Os:fix": {
+  "reference_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2070,
+     2074
+    ],
+    "instruction_indices": [
+     47,
+     48,
+     49
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:Os:pre": {
+  "reference_sha256": "19239db84a8e1f4e6bb9ebd3353012912803e1502cdf40497b5bbbaca8430825",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5391
+    ],
+    "instruction_indices": [
+     505,
+     506,
+     507,
+     508
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:Os:fix": {
+  "reference_sha256": "d47b4782204f6562645a2ba326ad3bd57c727cb924b2b0e91b6dc53c48d538e0",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5397
+    ],
+    "instruction_indices": [
+     505,
+     506,
+     507,
+     508,
+     509,
+     510,
+     511
+    ]
+   }
+  ]
+ },
+ "CVE-2022-25315:Os:pre": {
+  "reference_sha256": "d80ddf03f1873b3c16fd8275aab01af5d708a92e2652a147a20bf367a8c4d2c7",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2565,
+     2566
+    ],
+    "instruction_indices": [
+     7,
+     8,
+     10,
+     11
+    ]
+   },
+   {
+    "lines": [
+     2577,
+     2577
+    ],
+    "instruction_indices": [
+     14,
+     16
+    ]
+   }
+  ]
+ },
+ "CVE-2022-25315:Os:fix": {
+  "reference_sha256": "3ead337af32618f3c70eecb9f4d562b7a980d543ff15e413698a817b1d973fd0",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2566,
+     2566
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     2578,
+     2582
+    ],
+    "instruction_indices": [
+     16,
+     17,
+     18,
+     19,
+     21
+    ]
+   }
+  ]
+ },
+ "CVE-2024-45490:Os:pre": {
+  "reference_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2040,
+     2041
+    ],
+    "instruction_indices": [
+     5,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  ]
+ },
+ "CVE-2024-45490:Os:fix": {
+  "reference_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2041,
+     2046
+    ],
+    "instruction_indices": [
+     7
+    ]
+   }
+  ]
+ },
+ "CVE-2024-50602:Os:pre": {
+  "reference_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ },
+ "CVE-2024-50602:Os:fix": {
+  "reference_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ },
+ "CVE-2022-23852:O1:pre": {
+  "reference_sha256": "13a430968763c79067cdf95ec7d182e8b973509efd531f0b9600e02716a4491e",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2069,
+     2070
+    ],
+    "instruction_indices": [
+     48
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23852:O1:fix": {
+  "reference_sha256": "870f213d4662e98180d87f8328e912d9ce6954c5ad518c35625d068050e17e24",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2070,
+     2074
+    ],
+    "instruction_indices": [
+     48,
+     49,
+     50
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:O1:pre": {
+  "reference_sha256": "870f213d4662e98180d87f8328e912d9ce6954c5ad518c35625d068050e17e24",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5391
+    ],
+    "instruction_indices": [
+     1515,
+     1516,
+     1517
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:O1:fix": {
+  "reference_sha256": "a9a40f90d087030852b5b93f33e93ffb6b9cb39cb69976f97f64e0372b247422",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5397
+    ],
+    "instruction_indices": [
+     1515,
+     1516,
+     1517,
+     1518,
+     1519,
+     1520
+    ]
+   }
+  ]
+ },
+ "CVE-2022-25315:O1:pre": {
+  "reference_sha256": "1903d66a4211001c8f79739006ca2e20b87d3affeb76da8da77fa77cccd35807",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2565,
+     2566
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     2577,
+     2577
+    ],
+    "instruction_indices": []
+   }
+  ]
+ },
+ "CVE-2022-25315:O1:fix": {
+  "reference_sha256": "2821842b58768c5d2e327e6e1c9bc7fa58984396dc926c192ad60374331625c3",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2566,
+     2566
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     2578,
+     2582
+    ],
+    "instruction_indices": []
+   }
+  ]
+ },
+ "CVE-2024-45490:O1:pre": {
+  "reference_sha256": "0995696576f84858a06b8b58bec35459bd6afd6756d5b571118f5560275a5622",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2040,
+     2041
+    ],
+    "instruction_indices": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "CVE-2024-45490:O1:fix": {
+  "reference_sha256": "46312913b9b87d3e3f707f589103baa1d16e16800cf167a51b4f06882fa72ede",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2041,
+     2046
+    ],
+    "instruction_indices": [
+     5
+    ]
+   }
+  ]
+ },
+ "CVE-2024-50602:O1:pre": {
+  "reference_sha256": "affa7aa4f16b34560154445048455d9e6ed1b4f6f1471af6e2cb6bfac14d3c1a",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ },
+ "CVE-2024-50602:O1:fix": {
+  "reference_sha256": "76d48ade3ee8412d84e445268de6283bb33857e2821b5fe305c35574d6b15e6e",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ },
+ "CVE-2022-23852:O2:pre": {
+  "reference_sha256": "25b15e5909bffbcd3360a83d796d0d4875f06ef116ba4b137c6b5facfdebd41d",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2069,
+     2070
+    ],
+    "instruction_indices": [
+     53
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23852:O2:fix": {
+  "reference_sha256": "c8c5236822f7a0f990825089526a6460f277227254ae89cd2e9ee5a897a8d176",
+  "text_verified": true,
+  "symbol": "XML_GetBuffer",
+  "sites": [
+   {
+    "lines": [
+     2070,
+     2074
+    ],
+    "instruction_indices": [
+     53,
+     54,
+     55
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:O2:pre": {
+  "reference_sha256": "c8c5236822f7a0f990825089526a6460f277227254ae89cd2e9ee5a897a8d176",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5391
+    ],
+    "instruction_indices": [
+     442,
+     443,
+     444,
+     445
+    ]
+   }
+  ]
+ },
+ "CVE-2022-23990:O2:fix": {
+  "reference_sha256": "93b1351832d5051acf7fad5d6e9a6e63036733329e594cd3925085fdd0204c2d",
+  "text_verified": true,
+  "symbol": "doProlog",
+  "sites": [
+   {
+    "lines": [
+     5375,
+     5375
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     5391,
+     5397
+    ],
+    "instruction_indices": [
+     442,
+     443,
+     444,
+     445,
+     446,
+     447,
+     448
+    ]
+   }
+  ]
+ },
+ "CVE-2022-25315:O2:pre": {
+  "reference_sha256": "50190c88ac2dc22d45b7844c2f39ee887fa668ebee785783e96ba1bd067add8f",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2565,
+     2566
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     2577,
+     2577
+    ],
+    "instruction_indices": []
+   }
+  ]
+ },
+ "CVE-2022-25315:O2:fix": {
+  "reference_sha256": "a5a3bab92e5681c7a8e2b69ce8a9c566464f25d5e2bc3b2d95cf4d7b126a8879",
+  "text_verified": true,
+  "symbol": "storeRawNames",
+  "sites": [
+   {
+    "lines": [
+     2566,
+     2566
+    ],
+    "instruction_indices": []
+   },
+   {
+    "lines": [
+     2578,
+     2582
+    ],
+    "instruction_indices": []
+   }
+  ]
+ },
+ "CVE-2024-45490:O2:pre": {
+  "reference_sha256": "6f4908b2fbe9dd95ab91dfcc87b8ed6d466a3b0388ed949a0c3621f24a4d14b7",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2040,
+     2041
+    ],
+    "instruction_indices": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "CVE-2024-45490:O2:fix": {
+  "reference_sha256": "8251f215ff9a4c048bb31ab408d1e443fe442118064f61da234518faaa9f4cc5",
+  "text_verified": true,
+  "symbol": "XML_ParseBuffer",
+  "sites": [
+   {
+    "lines": [
+     2041,
+     2046
+    ],
+    "instruction_indices": [
+     5
+    ]
+   }
+  ]
+ },
+ "CVE-2024-50602:O2:pre": {
+  "reference_sha256": "cebf198043434bfd81d2b1f53556da11c112a5d82c9f8bc47cbe132722a4739a",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ },
+ "CVE-2024-50602:O2:fix": {
+  "reference_sha256": "6438487070ae3628da69bb3ae9e95b96cb36f9383bc1552861dadfe5364261ff",
+  "text_verified": true,
+  "symbol": "XML_StopParser",
+  "sites": []
+ }
+}

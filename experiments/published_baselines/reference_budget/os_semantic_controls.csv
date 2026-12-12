@@ -1,0 +1,14 @@
+side,control,observed,expected
+pre,unmodified,False,False
+fix,unmodified,True,True
+fix,guard_hidden,False,False
+fix,guard_inverted,False,False
+fix,wrong_argument_binding,False,False
+fix,error_store_hidden,False,False
+fix,wrong_field_value,False,False
+fix,different_field,False,False
+fix,different_return_value,False,False
+fix,error_return_hidden,False,False
+fix,ordinary_continuation_hidden,False,False
+fix,error_accessor_hidden,False,False
+fix,status_accessor_hidden,False,False

@@ -1,0 +1,241 @@
+reference_profiles,method,sample_id,cve,gold,prediction
+Os/O1/O2,Our combined method,0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,Our combined method,107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os/O1/O2,Our combined method,12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,Our combined method,12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os/O1/O2,Our combined method,2b9323e8da7b,CVE-2022-25315,Patched,Patched
+Os/O1/O2,Our combined method,42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+Os/O1/O2,Our combined method,493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os/O1/O2,Our combined method,68c66d6c08e2,CVE-2022-25315,Unpatched,Unpatched
+Os/O1/O2,Our combined method,69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,Our combined method,730014a4c634,CVE-2022-23852,Patched,Patched
+Os/O1/O2,Our combined method,86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,Our combined method,98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os/O1/O2,Our combined method,9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,Our combined method,afca57f24af0,CVE-2022-25315,Unpatched,Unpatched
+Os/O1/O2,Our combined method,b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os/O1/O2,Our combined method,bdb1c30cc28a,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,Our combined method,cb5878ec4404,CVE-2022-25315,Patched,Patched
+Os/O1/O2,Our combined method,d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os/O1/O2,Our combined method,ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os/O1/O2,Our combined method,f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os,Our method (single-profile adaptation),0be6c276857f,CVE-2024-45490,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os,Our method (single-profile adaptation),12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os,Our method (single-profile adaptation),12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os,Our method (single-profile adaptation),2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os,Our method (single-profile adaptation),42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+Os,Our method (single-profile adaptation),493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),69bfbfd3ec1a,CVE-2024-45490,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),730014a4c634,CVE-2022-23852,Patched,Patched
+Os,Our method (single-profile adaptation),86c3ae4659a6,CVE-2022-23852,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os,Our method (single-profile adaptation),9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os,Our method (single-profile adaptation),afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os,Our method (single-profile adaptation),cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os,Our method (single-profile adaptation),d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os,Our method (single-profile adaptation),ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os,Our method (single-profile adaptation),f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os,TLSH (nearest reference),0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os,TLSH (nearest reference),107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os,TLSH (nearest reference),12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os,TLSH (nearest reference),12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os,TLSH (nearest reference),2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os,TLSH (nearest reference),42d6ff1e41e5,CVE-2022-23852,Patched,Unpatched
+Os,TLSH (nearest reference),493de722b8bd,CVE-2022-23990,Unpatched,Patched
+Os,TLSH (nearest reference),68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os,TLSH (nearest reference),69bfbfd3ec1a,CVE-2024-45490,Unpatched,Patched
+Os,TLSH (nearest reference),730014a4c634,CVE-2022-23852,Patched,Patched
+Os,TLSH (nearest reference),86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os,TLSH (nearest reference),98208c65ed6d,CVE-2022-23990,Patched,Patched
+Os,TLSH (nearest reference),9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os,TLSH (nearest reference),afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os,TLSH (nearest reference),b66699cc1834,CVE-2022-23990,Unpatched,Patched
+Os,TLSH (nearest reference),bdb1c30cc28a,CVE-2022-23852,Unpatched,Patched
+Os,TLSH (nearest reference),cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os,TLSH (nearest reference),d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os,TLSH (nearest reference),ed85773a5be3,CVE-2022-23990,Patched,Patched
+Os,TLSH (nearest reference),f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,TLSH (nearest reference),42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),493de722b8bd,CVE-2022-23990,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,TLSH (nearest reference),69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),730014a4c634,CVE-2022-23852,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),98208c65ed6d,CVE-2022-23990,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,TLSH (nearest reference),b66699cc1834,CVE-2022-23990,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),bdb1c30cc28a,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,TLSH (nearest reference),cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,TLSH (nearest reference),d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),ed85773a5be3,CVE-2022-23990,Patched,Patched
+Os/O1/O2,TLSH (nearest reference),f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os,ssdeep (nearest reference),0be6c276857f,CVE-2024-45490,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os,ssdeep (nearest reference),12d9fbb17440,CVE-2024-50602,Unpatched,Patched
+Os,ssdeep (nearest reference),12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os,ssdeep (nearest reference),2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os,ssdeep (nearest reference),42d6ff1e41e5,CVE-2022-23852,Patched,Inconclusive
+Os,ssdeep (nearest reference),493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),69bfbfd3ec1a,CVE-2024-45490,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),730014a4c634,CVE-2022-23852,Patched,Inconclusive
+Os,ssdeep (nearest reference),86c3ae4659a6,CVE-2022-23852,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os,ssdeep (nearest reference),9c70a0ef733c,CVE-2024-50602,Unpatched,Patched
+Os,ssdeep (nearest reference),afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os,ssdeep (nearest reference),cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os,ssdeep (nearest reference),d4d81320a5e5,CVE-2024-45490,Patched,Inconclusive
+Os,ssdeep (nearest reference),ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os,ssdeep (nearest reference),f91bb813ed61,CVE-2024-45490,Patched,Inconclusive
+Os/O1/O2,ssdeep (nearest reference),0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,ssdeep (nearest reference),42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),493de722b8bd,CVE-2022-23990,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,ssdeep (nearest reference),69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),730014a4c634,CVE-2022-23852,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),98208c65ed6d,CVE-2022-23990,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,ssdeep (nearest reference),b66699cc1834,CVE-2022-23990,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),bdb1c30cc28a,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,ssdeep (nearest reference),cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,ssdeep (nearest reference),d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),ed85773a5be3,CVE-2022-23990,Patched,Patched
+Os/O1/O2,ssdeep (nearest reference),f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os,"BinXray (Capstone, stripped)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os,"BinXray (Capstone, stripped)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os,"BinXray (Capstone, stripped)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os,"BinXray (Capstone, stripped)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os,"BinXray (Capstone, stripped)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os,"BinXray (Capstone, stripped)",42d6ff1e41e5,CVE-2022-23852,Patched,Unpatched
+Os,"BinXray (Capstone, stripped)",493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os,"BinXray (Capstone, stripped)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os,"BinXray (Capstone, stripped)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os,"BinXray (Capstone, stripped)",730014a4c634,CVE-2022-23852,Patched,Inconclusive
+Os,"BinXray (Capstone, stripped)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os,"BinXray (Capstone, stripped)",98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os,"BinXray (Capstone, stripped)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os,"BinXray (Capstone, stripped)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os,"BinXray (Capstone, stripped)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os,"BinXray (Capstone, stripped)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os,"BinXray (Capstone, stripped)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os,"BinXray (Capstone, stripped)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os,"BinXray (Capstone, stripped)",ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os,"BinXray (Capstone, stripped)",f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os,"BinXray (Capstone, companion)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os,"BinXray (Capstone, companion)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os,"BinXray (Capstone, companion)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os,"BinXray (Capstone, companion)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os,"BinXray (Capstone, companion)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os,"BinXray (Capstone, companion)",42d6ff1e41e5,CVE-2022-23852,Patched,Unpatched
+Os,"BinXray (Capstone, companion)",493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os,"BinXray (Capstone, companion)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os,"BinXray (Capstone, companion)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os,"BinXray (Capstone, companion)",730014a4c634,CVE-2022-23852,Patched,Inconclusive
+Os,"BinXray (Capstone, companion)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os,"BinXray (Capstone, companion)",98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os,"BinXray (Capstone, companion)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os,"BinXray (Capstone, companion)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os,"BinXray (Capstone, companion)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os,"BinXray (Capstone, companion)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os,"BinXray (Capstone, companion)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os,"BinXray (Capstone, companion)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os,"BinXray (Capstone, companion)",ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os,"BinXray (Capstone, companion)",f91bb813ed61,CVE-2024-45490,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",730014a4c634,CVE-2022-23852,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, stripped)",f91bb813ed61,CVE-2024-45490,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, companion)",42d6ff1e41e5,CVE-2022-23852,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",493de722b8bd,CVE-2022-23990,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, companion)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",730014a4c634,CVE-2022-23852,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",98208c65ed6d,CVE-2022-23990,Patched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, companion)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, companion)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Unpatched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+single target-matched O1 or O2,"BinXray (Capstone, companion)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",ed85773a5be3,CVE-2022-23990,Patched,Patched
+single target-matched O1 or O2,"BinXray (Capstone, companion)",f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, stripped)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, stripped)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, stripped)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, stripped)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, stripped)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",42d6ff1e41e5,CVE-2022-23852,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",493de722b8bd,CVE-2022-23990,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, stripped)",730014a4c634,CVE-2022-23852,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, stripped)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, stripped)",98208c65ed6d,CVE-2022-23990,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, stripped)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, stripped)",ed85773a5be3,CVE-2022-23990,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, stripped)",f91bb813ed61,CVE-2024-45490,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",0be6c276857f,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",107e2cea9c67,CVE-2024-50602,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",12d9fbb17440,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",12f0e25e304e,CVE-2024-50602,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",2b9323e8da7b,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",42d6ff1e41e5,CVE-2022-23852,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",493de722b8bd,CVE-2022-23990,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",68c66d6c08e2,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",69bfbfd3ec1a,CVE-2024-45490,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",730014a4c634,CVE-2022-23852,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",86c3ae4659a6,CVE-2022-23852,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",98208c65ed6d,CVE-2022-23990,Patched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",9c70a0ef733c,CVE-2024-50602,Unpatched,Unpatched
+Os/O1/O2,"BinXray (Capstone, companion)",afca57f24af0,CVE-2022-25315,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",b66699cc1834,CVE-2022-23990,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",bdb1c30cc28a,CVE-2022-23852,Unpatched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",cb5878ec4404,CVE-2022-25315,Patched,Inconclusive
+Os/O1/O2,"BinXray (Capstone, companion)",d4d81320a5e5,CVE-2024-45490,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",ed85773a5be3,CVE-2022-23990,Patched,Patched
+Os/O1/O2,"BinXray (Capstone, companion)",f91bb813ed61,CVE-2024-45490,Patched,Patched

@@ -1,0 +1,11 @@
+cve,target_opt,shared_old_version,old_id,backport_id,upgrade_id,old_verdict,backport_verdict,upgrade_verdict,same_version_pair,upgrade_alert,fix_commit
+CVE-2022-23852,O1,2.4.3,bdb1c30cc28a,730014a4c634,43e3032e28b0,Inconclusive,Patched,Patched,backport_only,0,847a645152f5ebc10ac63b74b604d0c1a79fae40
+CVE-2022-23852,O2,2.4.3,86c3ae4659a6,42d6ff1e41e5,d53f4f2d2516,Inconclusive,Patched,Patched,backport_only,0,847a645152f5ebc10ac63b74b604d0c1a79fae40
+CVE-2022-23990,O1,2.4.3,493de722b8bd,ed85773a5be3,eff3d4a7e54b,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,ede41d1e186ed2aba88a06e84cac839b770af3a1
+CVE-2022-23990,O2,2.4.3,b66699cc1834,98208c65ed6d,b4ab854c9133,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,ede41d1e186ed2aba88a06e84cac839b770af3a1
+CVE-2022-25315,O1,2.4.4,afca57f24af0,2b9323e8da7b,6a07424d15fc,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,eb0362808b4f9f1e2345a0cf203b8cc196d776d9
+CVE-2022-25315,O2,2.4.4,68c66d6c08e2,cb5878ec4404,483536de20bc,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,eb0362808b4f9f1e2345a0cf203b8cc196d776d9
+CVE-2024-45490,O1,2.6.2,69bfbfd3ec1a,f91bb813ed61,fc73d19b2db9,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,5c1a31642e243f4870c0bd1f2afc7597976521bf
+CVE-2024-45490,O2,2.6.2,0be6c276857f,d4d81320a5e5,e0abc9dbe5fc,Inconclusive,Inconclusive,Inconclusive,both_inconclusive,0,5c1a31642e243f4870c0bd1f2afc7597976521bf
+CVE-2024-50602,O1,2.6.3,9c70a0ef733c,12f0e25e304e,5c0fdbd4ba9a,Unpatched,Patched,Inconclusive,both_correct,0,51c7019069b862e88d94ed228659e70bddd5de09
+CVE-2024-50602,O2,2.6.3,12d9fbb17440,107e2cea9c67,dbd412535431,Unpatched,Patched,Inconclusive,both_correct,0,51c7019069b862e88d94ed228659e70bddd5de09

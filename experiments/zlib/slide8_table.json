@@ -1,0 +1,56 @@
+{
+  "deck_name": "Beyond Version Matching - 副本.pptx",
+  "deck_sha256": "c10e830564b896f935cc690d7bd893db378f9fcab6a2e3c6463142f3ed12c15f",
+  "slide": "ppt/slides/slide8.xml",
+  "slide_xml_sha256": "44bafb1b7dab4ef23d47b270bfb91ef59558f1a0cf3087654614ad26f4828fe3",
+  "headers": [
+    "Test files",
+    "Files",
+    "Decided",
+    "Not enough evidence"
+  ],
+  "body": [
+    [
+      "Android zlib at -O2 (Android 12, 13)",
+      "2",
+      "2",
+      "0"
+    ],
+    [
+      "Official releases 1.2.11 and 1.2.12",
+      "2",
+      "2",
+      "0"
+    ],
+    [
+      "Reference builds used for the signature",
+      "4",
+      "3",
+      "1"
+    ],
+    [
+      "Official builds at -O1 and -Os (new levels)",
+      "4",
+      "0",
+      "4"
+    ],
+    [
+      "Android zlib rebuilt at -O0 and -Os",
+      "2",
+      "1",
+      "1"
+    ],
+    [
+      "Android zlib with local symbols removed",
+      "1",
+      "0",
+      "1"
+    ],
+    [
+      "Total",
+      "15",
+      "8",
+      "7"
+    ]
+  ]
+}

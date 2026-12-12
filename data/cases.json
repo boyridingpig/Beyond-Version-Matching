@@ -1,0 +1,103 @@
+[
+  {
+    "cve": "CVE-2022-23852",
+    "component": "libexpat",
+    "primary_patch_function": "XML_GetBuffer",
+    "function_source": "expat/lib/xmlparse.c",
+    "changed_library_files": [
+      "expat/lib/xmlparse.c"
+    ],
+    "old_version": "2.4.3",
+    "old_tag": "R_2_4_3",
+    "old_release_commit": "57c7da69b78e3698e112a6b5da19d5109b8232d1",
+    "fix_parent": "8fb2211e997679ce7aae9d0234983052c1054f62",
+    "fix_commit": "847a645152f5ebc10ac63b74b604d0c1a79fae40",
+    "first_fixed_version": "2.4.4",
+    "fixed_tag": "R_2_4_4",
+    "fixed_release_commit": "81b89678e200820271b72cacdd45fb5868855765",
+    "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-23852",
+    "upstream_fix": "https://github.com/libexpat/libexpat/commit/847a645152f5ebc10ac63b74b604d0c1a79fae40",
+    "release_notes": "https://github.com/libexpat/libexpat/blob/81b89678e200820271b72cacdd45fb5868855765/expat/Changes"
+  },
+  {
+    "cve": "CVE-2022-23990",
+    "component": "libexpat",
+    "primary_patch_function": "doProlog",
+    "function_source": "expat/lib/xmlparse.c",
+    "changed_library_files": [
+      "expat/lib/xmlparse.c"
+    ],
+    "old_version": "2.4.3",
+    "old_tag": "R_2_4_3",
+    "old_release_commit": "57c7da69b78e3698e112a6b5da19d5109b8232d1",
+    "fix_parent": "5f100ffa78b74da8020b71d1582a8979193c1359",
+    "fix_commit": "ede41d1e186ed2aba88a06e84cac839b770af3a1",
+    "first_fixed_version": "2.4.4",
+    "fixed_tag": "R_2_4_4",
+    "fixed_release_commit": "81b89678e200820271b72cacdd45fb5868855765",
+    "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-23990",
+    "upstream_fix": "https://github.com/libexpat/libexpat/commit/ede41d1e186ed2aba88a06e84cac839b770af3a1",
+    "release_notes": "https://github.com/libexpat/libexpat/blob/81b89678e200820271b72cacdd45fb5868855765/expat/Changes"
+  },
+  {
+    "cve": "CVE-2022-25315",
+    "component": "libexpat",
+    "primary_patch_function": "storeRawNames",
+    "function_source": "expat/lib/xmlparse.c",
+    "changed_library_files": [
+      "expat/lib/xmlparse.c"
+    ],
+    "old_version": "2.4.4",
+    "old_tag": "R_2_4_4",
+    "old_release_commit": "81b89678e200820271b72cacdd45fb5868855765",
+    "fix_parent": "81b89678e200820271b72cacdd45fb5868855765",
+    "fix_commit": "eb0362808b4f9f1e2345a0cf203b8cc196d776d9",
+    "first_fixed_version": "2.4.5",
+    "fixed_tag": "R_2_4_5",
+    "fixed_release_commit": "97a4840578693a346e79302909b67d97492e1880",
+    "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-25315",
+    "upstream_fix": "https://github.com/libexpat/libexpat/commit/eb0362808b4f9f1e2345a0cf203b8cc196d776d9",
+    "release_notes": "https://github.com/libexpat/libexpat/blob/97a4840578693a346e79302909b67d97492e1880/expat/Changes"
+  },
+  {
+    "cve": "CVE-2024-45490",
+    "component": "libexpat",
+    "primary_patch_function": "XML_ParseBuffer",
+    "function_source": "expat/lib/xmlparse.c",
+    "changed_library_files": [
+      "expat/lib/xmlparse.c"
+    ],
+    "old_version": "2.6.2",
+    "old_tag": "R_2_6_2",
+    "old_release_commit": "fa75b96546c069d17b8f80d91e0f4ef0cde3790d",
+    "fix_parent": "ed4090af841ebd8a7b2e367280407d74e748a7dd",
+    "fix_commit": "5c1a31642e243f4870c0bd1f2afc7597976521bf",
+    "first_fixed_version": "2.6.3",
+    "fixed_tag": "R_2_6_3",
+    "fixed_release_commit": "88b3ed553d8ad335559254863a33360d55b9f1d6",
+    "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-45490",
+    "upstream_fix": "https://github.com/libexpat/libexpat/commit/5c1a31642e243f4870c0bd1f2afc7597976521bf",
+    "release_notes": "https://github.com/libexpat/libexpat/blob/88b3ed553d8ad335559254863a33360d55b9f1d6/expat/Changes"
+  },
+  {
+    "cve": "CVE-2024-50602",
+    "component": "libexpat",
+    "primary_patch_function": "XML_StopParser",
+    "function_source": "expat/lib/xmlparse.c",
+    "changed_library_files": [
+      "expat/lib/expat.h",
+      "expat/lib/xmlparse.c"
+    ],
+    "old_version": "2.6.3",
+    "old_tag": "R_2_6_3",
+    "old_release_commit": "88b3ed553d8ad335559254863a33360d55b9f1d6",
+    "fix_parent": "b70c8f5e511826dfd1c9f38b51fe0495dd140dec",
+    "fix_commit": "51c7019069b862e88d94ed228659e70bddd5de09",
+    "first_fixed_version": "2.6.4",
+    "fixed_tag": "R_2_6_4",
+    "fixed_release_commit": "2691aff4304a6d7e053199c205620136481b9dd1",
+    "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2024-50602",
+    "upstream_fix": "https://github.com/libexpat/libexpat/commit/51c7019069b862e88d94ed228659e70bddd5de09",
+    "release_notes": "https://github.com/libexpat/libexpat/blob/2691aff4304a6d7e053199c205620136481b9dd1/expat/Changes"
+  }
+]

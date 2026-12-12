@@ -1,0 +1,69 @@
+{
+  "automotive_tag": "android-automotiveos-14.0.0_lts2",
+  "manifest": {
+    "project": "platform/manifest",
+    "commit": "1c172e0fc64b4b4bc9ac24c4c3d4a15fed431bda",
+    "tag_url": "https://android.googlesource.com/platform/manifest/+/refs/tags/android-automotiveos-14.0.0_lts2",
+    "tree_url": "https://android.googlesource.com/platform/manifest/+/1c172e0fc64b4b4bc9ac24c4c3d4a15fed431bda",
+    "file": {
+      "path": "default.xml",
+      "url": "https://android.googlesource.com/platform/manifest/+/1c172e0fc64b4b4bc9ac24c4c3d4a15fed431bda/default.xml",
+      "bytes": 129018,
+      "sha256": "e579e5b3953e3248db3486e637b10735d9e415eebc9fc601c651463ce05aa8ec"
+    }
+  },
+  "contemporaneous_source_project": {
+    "project": "platform/external/expat",
+    "commit": "ca7deb5c520590dc0be6eeb7db76ce6246a638c3",
+    "tag_url": "https://android.googlesource.com/platform/external/expat/+/refs/tags/android-automotiveos-14.0.0_lts2",
+    "tree_url": "https://android.googlesource.com/platform/external/expat/+/ca7deb5c520590dc0be6eeb7db76ce6246a638c3",
+    "metadata": {
+      "path": "METADATA",
+      "url": "https://android.googlesource.com/platform/external/expat/+/ca7deb5c520590dc0be6eeb7db76ce6246a638c3/METADATA",
+      "bytes": 871,
+      "sha256": "31ea1d3208e896fb24032bd0e9c4ff8b1e8105ca856bc6a6dd396f248f31943e"
+    },
+    "build_definition": {
+      "path": "Android.bp",
+      "url": "https://android.googlesource.com/platform/external/expat/+/ca7deb5c520590dc0be6eeb7db76ce6246a638c3/Android.bp",
+      "bytes": 3101,
+      "sha256": "e1ff0b97d2a1e2bd697d868b5f80633244d193738fa2de14173a56e39753ca0d"
+    },
+    "declared_version": "R_2_5_0"
+  },
+  "compatibility_prebuilt_project": {
+    "project": "platform/prebuilts/vndk/v33",
+    "commit": "f0e841891ac152ddd3e9db7552f5c905c10ffd3b",
+    "tag_url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/refs/tags/android-automotiveos-14.0.0_lts2",
+    "tree_url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/f0e841891ac152ddd3e9db7552f5c905c10ffd3b",
+    "module": {
+      "path": "arm64/Android.bp",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/f0e841891ac152ddd3e9db7552f5c905c10ffd3b/arm64/Android.bp",
+      "bytes": 315130,
+      "sha256": "a8d7d3a4e6e3b081ed7be6c2729aae80e665e8ec176fe7e50dd8840ff93a0b72"
+    },
+    "notice": {
+      "path": "common/NOTICE_FILES/libexpat.so.txt",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/f0e841891ac152ddd3e9db7552f5c905c10ffd3b/common/NOTICE_FILES/libexpat.so.txt",
+      "bytes": 2288,
+      "sha256": "6783b4248cb9fb573f5c758cb3c719ea4e4bc7064a5695863b2b4c49bfd0f2ed"
+    },
+    "header": {
+      "path": "arm64/include/external/expat/lib/expat.h",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/f0e841891ac152ddd3e9db7552f5c905c10ffd3b/arm64/include/external/expat/lib/expat.h",
+      "bytes": 42636,
+      "sha256": "cabaab6c0330893e4fff25f54a00ca1b8e369e06fc359d78f19d84f11c91cf5c"
+    },
+    "elf": {
+      "path": "arm64/arch-arm64-armv8-a/shared/vndk-core/libexpat.so",
+      "url": "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/f0e841891ac152ddd3e9db7552f5c905c10ffd3b/arm64/arch-arm64-armv8-a/shared/vndk-core/libexpat.so",
+      "bytes": 150872,
+      "sha256": "758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f",
+      "architecture": "AArch64, ELF64, little endian"
+    },
+    "embedded_version": "2.4.6",
+    "header_version": "2.4.6"
+  },
+  "observation_unit": "One official VNDK-v33 prebuilt ELF in an AAOS-tagged AOSP manifest.",
+  "provenance_limit": "The manifest identifies separate source and snapshot projects. It does not establish that external/expat at this tag built the v33 ELF, or that a particular vehicle image contains it."
+}

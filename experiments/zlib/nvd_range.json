@@ -1,0 +1,12 @@
+{
+  "cve": "CVE-2018-25032",
+  "nvd_modified": "2026-12-08T13:17:47.853",
+  "source": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2018-25032",
+  "matched_cpe": {
+    "vulnerable": true,
+    "criteria": "cpe:2.3:a:zlib:zlib:*:*:*:*:*:*:*:*",
+    "versionStartIncluding": "1.2.2.2",
+    "versionEndExcluding": "1.2.12",
+    "matchCriteriaId": "149842FE-9498-47E0-A8A3-B30BF505E1A4"
+  }
+}

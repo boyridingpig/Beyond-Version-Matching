@@ -1,0 +1,6 @@
+method,closed_backports,wrongly_closed,confirmed_unpatched,unresolved,formerly_unknown_patched,formerly_unknown_unpatched,formerly_unknown_remaining
+baseline,4,0,2,14,0,0,14
+baseline_plus_cross_raw_stable,4,0,2,14,0,0,14
+baseline_plus_cross_all,4,0,2,14,0,0,14
+baseline_plus_exact,8,0,8,4,4,6,4
+combined,8,0,8,4,4,6,4

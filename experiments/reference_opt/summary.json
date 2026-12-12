@@ -1,0 +1,33 @@
+{
+  "total": 30,
+  "eligible": 30,
+  "excluded": 0,
+  "transitions": [
+    {
+      "original": "Inconclusive",
+      "alternate": "Inconclusive",
+      "count": 22
+    },
+    {
+      "original": "Patched",
+      "alternate": "Inconclusive",
+      "count": 4
+    },
+    {
+      "original": "Patched",
+      "alternate": "Patched",
+      "count": 2
+    },
+    {
+      "original": "Unpatched",
+      "alternate": "Unpatched",
+      "count": 2
+    }
+  ],
+  "alternate_whole_function": {
+    "none": 20,
+    "fix": 2,
+    "pre": 2,
+    "unavailable": 6
+  }
+}

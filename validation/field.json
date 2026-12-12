@@ -1,0 +1,78 @@
+[
+  {
+    "cve": "CVE-2024-45490",
+    "prediction": "Inconclusive",
+    "sha256": "758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f",
+    "truth": null,
+    "ref_pre_sha256": "febe1369a459d1fcf7d1815c9a973e665840f13b7dd23103432515bbdb0b5fc5",
+    "ref_fix_sha256": "21eb6d4308ba77b0eedd33b88e8f654568d4cd53683965bcae0746fe72dd7233",
+    "elapsed_s": 0.003992,
+    "symbols": [
+      {
+        "symbol": "XML_ParseBuffer",
+        "state": "Inconclusive",
+        "address": "0x90e4",
+        "regions": 5,
+        "old": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2024-50602",
+    "prediction": "Inconclusive",
+    "sha256": "758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f",
+    "truth": null,
+    "ref_pre_sha256": "6ef398c166986ae9bab4439523799badede6b38520047b8e724ead87e35a6415",
+    "ref_fix_sha256": "fb25300311db11fac38e9e01d98e648698595dd436554a11153c97c0b29e4258",
+    "elapsed_s": 0.003886,
+    "symbols": [
+      {
+        "symbol": "XML_StopParser",
+        "state": "Inconclusive",
+        "address": "0x9238",
+        "regions": 3,
+        "old": {
+          "full": false,
+          "hits": 1,
+          "witness_addresses": [
+            null,
+            "0x9240",
+            null
+          ]
+        },
+        "repair": {
+          "full": false,
+          "hits": 0,
+          "witness_addresses": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reason": "incomplete or conflicting local evidence"
+      }
+    ]
+  }
+]

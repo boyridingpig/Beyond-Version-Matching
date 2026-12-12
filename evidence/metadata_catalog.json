@@ -1,0 +1,124 @@
+{
+  "assertions": [
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "upstream-commit:847a645152f5ebc10ac63b74b604d0c1a79fae40",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/commit/847a645152f5ebc10ac63b74b604d0c1a79fae40"
+    },
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "upstream-tag:R_2_4_4",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/blob/81b89678e200820271b72cacdd45fb5868855765/expat/Changes"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "upstream-commit:ede41d1e186ed2aba88a06e84cac839b770af3a1",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/commit/ede41d1e186ed2aba88a06e84cac839b770af3a1"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "upstream-tag:R_2_4_4",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/blob/81b89678e200820271b72cacdd45fb5868855765/expat/Changes"
+    },
+    {
+      "cve": "CVE-2022-25315",
+      "subject_id": "upstream-commit:eb0362808b4f9f1e2345a0cf203b8cc196d776d9",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/commit/eb0362808b4f9f1e2345a0cf203b8cc196d776d9"
+    },
+    {
+      "cve": "CVE-2022-25315",
+      "subject_id": "upstream-tag:R_2_4_5",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/blob/97a4840578693a346e79302909b67d97492e1880/expat/Changes"
+    },
+    {
+      "cve": "CVE-2024-45490",
+      "subject_id": "upstream-commit:5c1a31642e243f4870c0bd1f2afc7597976521bf",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/commit/5c1a31642e243f4870c0bd1f2afc7597976521bf"
+    },
+    {
+      "cve": "CVE-2024-45490",
+      "subject_id": "upstream-tag:R_2_6_3",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/blob/88b3ed553d8ad335559254863a33360d55b9f1d6/expat/Changes"
+    },
+    {
+      "cve": "CVE-2024-50602",
+      "subject_id": "upstream-commit:51c7019069b862e88d94ed228659e70bddd5de09",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/commit/51c7019069b862e88d94ed228659e70bddd5de09"
+    },
+    {
+      "cve": "CVE-2024-50602",
+      "subject_id": "upstream-tag:R_2_6_4",
+      "patch_state": "Patched",
+      "source": "https://github.com/libexpat/libexpat/blob/2691aff4304a6d7e053199c205620136481b9dd1/expat/Changes"
+    },
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "android-runtime-bulletin:2022-09:10",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "android-runtime-bulletin:2022-09:11",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "android-runtime-bulletin:2022-09:12",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23852",
+      "subject_id": "android-runtime-bulletin:2022-09:12L",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "android-runtime-bulletin:2022-09:10",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "android-runtime-bulletin:2022-09:11",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "android-runtime-bulletin:2022-09:12",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    },
+    {
+      "cve": "CVE-2022-23990",
+      "subject_id": "android-runtime-bulletin:2022-09:12L",
+      "patch_state": "Patched",
+      "source": "https://source.android.com/docs/security/bulletin/2022-09-01"
+    }
+  ],
+  "artifact_subjects": {
+    "758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f": [
+      "android-build:vndk:10954093",
+      "android-source-commit:b8e99589d7f6eb114331bd3808842c9fcb36db41"
+    ]
+  },
+  "subject_evidence": [
+    "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/ed7ede134401f09ef2fef1b1edcf789f35fee730",
+    "https://android.googlesource.com/platform/prebuilts/vndk/v33/+/ed7ede134401f09ef2fef1b1edcf789f35fee730/arm64/configs/module_paths.txt",
+    "https://ci.android.com/builds/submitted/10954093/vndk/latest/raw/manifest_10954093.xml"
+  ],
+  "scope": "The import, module map and manifest name the public snapshot's build and Android source revision. Upstream source content comparisons are reserved for an external source cross-check. The laboratory files carry no public build subject."
+}

@@ -1,0 +1,5 @@
+group,reference,n,decided,correct,false_alerts,false_alerts_closed,truly_unpatched,wrongly_closed,unpatched_confirmed,all_wrong
+all paired,original,30,8,8,10,4,10,0,2,0
+all paired,alternate,30,4,4,10,2,10,0,2,0
+no alternate whole-function equality,original,26,4,4,8,2,8,0,0,0
+no alternate whole-function equality,alternate,26,0,0,8,0,8,0,0,0

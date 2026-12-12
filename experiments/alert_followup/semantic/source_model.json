@@ -1,0 +1,8 @@
+{
+  "source_commit": "5c1a31642e243f4870c0bd1f2afc7597976521bf",
+  "header_sha256": "1a434bf3d2f9fb8a0b5adb79201a942788d11824c3e5b46a0b9962c0c482016c",
+  "xmlparse_sha256": "0ec5952ae9b1180772fa01027f68f15e10049ed9028a4fb3e275fc4810b5c723",
+  "invalid_argument_enum": 41,
+  "error_return_enum": 0,
+  "source": "https://github.com/libexpat/libexpat/commit/5c1a31642e243f4870c0bd1f2afc7597976521bf"
+}

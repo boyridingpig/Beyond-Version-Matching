@@ -1,0 +1,17 @@
+method,setting,scope,n,backports,backports_closed,true_unpatched,unsafe_closures,unpatched_confirmed,patched_marked_unpatched,upgrade_patched,inconclusive
+TLSH,all_profiles,alert20,20,10,8,10,0,8,0,0,4
+TLSH,all_profiles,all30,30,10,8,10,0,8,2,6,6
+TLSH,all_profiles,no_copy_alert4,4,2,2,2,0,2,0,0,0
+TLSH,all_profiles,upgrade10,10,0,0,0,0,0,2,6,2
+TLSH,cross_opt_Os,alert20,20,10,7,10,4,4,1,0,4
+TLSH,cross_opt_Os,all30,30,10,7,10,4,4,4,4,7
+TLSH,cross_opt_Os,no_copy_alert4,4,2,2,2,2,0,0,0,0
+TLSH,cross_opt_Os,upgrade10,10,0,0,0,0,0,3,4,3
+ssdeep,all_profiles,alert20,20,10,8,10,0,8,0,0,4
+ssdeep,all_profiles,all30,30,10,8,10,0,8,0,6,8
+ssdeep,all_profiles,no_copy_alert4,4,2,2,2,0,2,0,0,0
+ssdeep,all_profiles,upgrade10,10,0,0,0,0,0,0,6,4
+ssdeep,cross_opt_Os,alert20,20,10,2,10,2,0,0,0,16
+ssdeep,cross_opt_Os,all30,30,10,2,10,2,0,0,0,26
+ssdeep,cross_opt_Os,no_copy_alert4,4,2,0,2,0,0,0,0,4
+ssdeep,cross_opt_Os,upgrade10,10,0,0,0,0,0,0,0,10

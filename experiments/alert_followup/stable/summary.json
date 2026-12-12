@@ -1,0 +1,53 @@
+{
+  "protocol_sha256": "904333fd4367802f4025fc435159e487e1e8be032025d780d7ebe78b880cb064",
+  "transitions_by_gold_state": [
+    {
+      "state": "A",
+      "baseline": "Inconclusive",
+      "prediction": "Inconclusive",
+      "count": 8
+    },
+    {
+      "state": "A",
+      "baseline": "Unpatched",
+      "prediction": "Unpatched",
+      "count": 2
+    },
+    {
+      "state": "B",
+      "baseline": "Inconclusive",
+      "prediction": "Inconclusive",
+      "count": 6
+    },
+    {
+      "state": "B",
+      "baseline": "Patched",
+      "prediction": "Patched",
+      "count": 4
+    },
+    {
+      "state": "C",
+      "baseline": "Inconclusive",
+      "prediction": "Inconclusive",
+      "count": 8
+    },
+    {
+      "state": "C",
+      "baseline": "Patched",
+      "prediction": "Patched",
+      "count": 2
+    }
+  ],
+  "controls": {
+    "pre": {
+      "n": 10,
+      "excluded": 0,
+      "repair_matches": 0
+    },
+    "fix": {
+      "n": 10,
+      "excluded": 0,
+      "repair_matches": 4
+    }
+  }
+}

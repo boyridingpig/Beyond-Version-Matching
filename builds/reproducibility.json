@@ -1,0 +1,37 @@
+{
+  "fresh_repeat_build": {
+    "target_stripped_files_verified_identical": 30,
+    "target_symbol_files_verified_identical": 30,
+    "reference_files_verified_identical": 10,
+    "target_unique_sha256": 22,
+    "index_files_verified_identical": [
+      "manifest.csv",
+      "targets.csv",
+      "references.csv"
+    ]
+  },
+  "configuration": {
+    "source_project": "platform/external/expat",
+    "android-automotiveos-14.0.0_lts2": "ca7deb5c520590dc0be6eeb7db76ce6246a638c3",
+    "android-14.0.0_r1": "18a12a71c3e190c79df0113896d8d3a442959977",
+    "identical_git_tree": "a58030e6d38158920fcd5e6d18fa748b0a01d41f",
+    "verified_files": {
+      "Android.bp": "e1ff0b97d2a1e2bd697d868b5f80633244d193738fa2de14173a56e39753ca0d",
+      "expat_config.h": "33434fa023785a05c2822a826cd2e9e8153b74c687acc55ff49c73c16832d815",
+      "libexpat_blocklist.txt": "90dfbb584e05e536b71d0d591b5c6f5d97513976cdff7ede852e765939ce910f",
+      "COPYING": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534"
+    }
+  },
+  "downloaded_inputs": {
+    "com.android.runtime-arm64.apex": "ff417b36a48f2bd25dfcc99a576959dd70b625c958ca9cfffe8e417118738625",
+    "qemu72.deb": "c3e3ba2bd87f8c5b9a5da5ef21b5a3b82d7c63b89dd448d9ddaa4eabc5b6e402",
+    "android-ndk-r27d-windows.zip": "82094f53e66a76b6a9ec4fc35a5076091a92de3b91d13c5d4a7cfdb226304c59"
+  },
+  "runtime_libraries": {
+    "libc.so": "2e02c1a766427e518aaaf7f0138fd80cc927f4e1f9a73e3c859a13985fa9c02d",
+    "libdl.so": "146669c99fef6efa03f133e61a5479d82c46592aaaf1b8e6ceeb7a5e4b135d76",
+    "libdl_android.so": "534173708a2ba6166cd76b30ec96b5eb534a6e10e7c457b202959425abd40407",
+    "libm.so": "d5348e97648de62112f1625a70e87a93771ba641d1ee0c3f61f47e0858dec1e8",
+    "linker64": "cef310c3db9f6bd59c20da7c83a6e63b9dd30f42ccd03cc0ccaa5c8771eb47ac"
+  }
+}

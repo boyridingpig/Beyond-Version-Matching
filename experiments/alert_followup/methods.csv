@@ -1,0 +1,22 @@
+scope,method,cases,backports,backports_closed,unpatched,wrongly_closed,old_confirmed,incorrectly_marked_old,review,extra_correct_closures
+all20,baseline,20,10,4,10,0,2,0,14,0
+all20,generic_local,20,10,4,10,0,2,0,14,0
+all20,matched_local,20,10,4,10,0,2,0,14,0
+all20,semantic_plus_baseline,20,10,6,10,0,2,0,12,2
+all20,all_local,20,10,6,10,0,2,0,12,2
+all20,full_file_plus_baseline,20,10,8,10,0,8,0,4,4
+all20,combined,20,10,8,10,0,8,0,4,4
+exact match to a reference,baseline,16,8,4,8,0,2,0,10,0
+exact match to a reference,generic_local,16,8,4,8,0,2,0,10,0
+exact match to a reference,matched_local,16,8,4,8,0,2,0,10,0
+exact match to a reference,semantic_plus_baseline,16,8,6,8,0,2,0,8,2
+exact match to a reference,all_local,16,8,6,8,0,2,0,8,2
+exact match to a reference,full_file_plus_baseline,16,8,8,8,0,8,0,0,4
+exact match to a reference,combined,16,8,8,8,0,8,0,0,4
+no exact match to any same-CVE reference,baseline,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,generic_local,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,matched_local,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,semantic_plus_baseline,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,all_local,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,full_file_plus_baseline,4,2,0,2,0,0,0,4,0
+no exact match to any same-CVE reference,combined,4,2,0,2,0,0,0,4,0

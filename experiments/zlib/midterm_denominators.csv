@@ -1,0 +1,4 @@
+population,files,decided,inconclusive,coverage_pct,evidence
+all files,15,8,7,53.33,arithmetic from archived group totals
+reference files,4,3,1,75.0,arithmetic from archived group totals
+other files,11,5,6,45.45,arithmetic from archived group totals

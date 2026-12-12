@@ -1,0 +1,58 @@
+{
+  "verifier_sha256_normalized_lf": "98d316d92b01a3dee4a52cd5ba7d96b4ae8f94322dab092cad2785ca80750c50",
+  "input_pairs": 30,
+  "unique_target_elfs": 22,
+  "eligible_version_alerts": 20,
+  "eligible_backports": 10,
+  "unchanged_source_optimization_pairs": 15,
+  "unchanged_decisions_with_map_removed": 30,
+  "decided_to_inconclusive": 0,
+  "lost_localizations_with_map_removed": 6,
+  "by_condition": {
+    "with_map": {
+      "localized": 24,
+      "decisions": {
+        "Inconclusive": 22,
+        "Patched": 6,
+        "Unpatched": 2
+      },
+      "decided": 8,
+      "correct": 8,
+      "incorrect_close": 0,
+      "correctly_closed_backport_alerts": 4,
+      "abstention_reasons": {
+        "both sides match": 5,
+        "neither side matches": 1,
+        "one side partially matches": 10,
+        "target: expected one defined symbol, found 0": 6
+      }
+    },
+    "elf_only": {
+      "localized": 18,
+      "decisions": {
+        "Inconclusive": 22,
+        "Patched": 6,
+        "Unpatched": 2
+      },
+      "decided": 8,
+      "correct": 8,
+      "incorrect_close": 0,
+      "correctly_closed_backport_alerts": 4,
+      "abstention_reasons": {
+        "both sides match": 4,
+        "target: expected one defined symbol, found 0": 12,
+        "one side partially matches": 6
+      }
+    }
+  },
+  "optimization": {
+    "with_map": {
+      "verdict_changes": 0,
+      "region_hit_count_changes": 4
+    },
+    "elf_only": {
+      "verdict_changes": 0,
+      "region_hit_count_changes": 1
+    }
+  }
+}

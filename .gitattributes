@@ -1,0 +1,3 @@
+# Preserve the archived bytes on checkout, including records used for digest checks.
+* -text
+*.so binary

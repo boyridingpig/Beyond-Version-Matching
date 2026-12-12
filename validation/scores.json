@@ -1,0 +1,285 @@
+{
+  "input_predictions_sha256": "8187e9f7df100333195bf2da60baba27707cccb5b6d2ed3894e2a6842b37d3d1",
+  "all": {
+    "total": 30,
+    "decided": 8,
+    "inconclusive": 22,
+    "correct": 8,
+    "wrong": 0,
+    "coverage": 0.26666666666666666,
+    "accuracy_on_decided": 1.0,
+    "correctly_resolved_fraction": 0.26666666666666666,
+    "confusion": {
+      "Unpatched": {
+        "Unpatched": 2,
+        "Patched": 0,
+        "Inconclusive": 8
+      },
+      "Patched": {
+        "Unpatched": 0,
+        "Patched": 6,
+        "Inconclusive": 14
+      }
+    }
+  },
+  "distinct_target_sha256": 22,
+  "by_source_state": {
+    "A": {
+      "total": 10,
+      "decided": 2,
+      "inconclusive": 8,
+      "correct": 2,
+      "wrong": 0,
+      "coverage": 0.2,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.2,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 2,
+          "Patched": 0,
+          "Inconclusive": 8
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 0
+        }
+      }
+    },
+    "B": {
+      "total": 10,
+      "decided": 4,
+      "inconclusive": 6,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.4,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.4,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 0
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 4,
+          "Inconclusive": 6
+        }
+      }
+    },
+    "C": {
+      "total": 10,
+      "decided": 2,
+      "inconclusive": 8,
+      "correct": 2,
+      "wrong": 0,
+      "coverage": 0.2,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.2,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 0
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 2,
+          "Inconclusive": 8
+        }
+      }
+    }
+  },
+  "by_cve": {
+    "CVE-2022-23852": {
+      "total": 6,
+      "decided": 4,
+      "inconclusive": 2,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.6666666666666666,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.6666666666666666,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 2
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 4,
+          "Inconclusive": 0
+        }
+      }
+    },
+    "CVE-2022-23990": {
+      "total": 6,
+      "decided": 0,
+      "inconclusive": 6,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "accuracy_on_decided": null,
+      "correctly_resolved_fraction": 0.0,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 2
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 4
+        }
+      }
+    },
+    "CVE-2022-25315": {
+      "total": 6,
+      "decided": 0,
+      "inconclusive": 6,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "accuracy_on_decided": null,
+      "correctly_resolved_fraction": 0.0,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 2
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 4
+        }
+      }
+    },
+    "CVE-2024-45490": {
+      "total": 6,
+      "decided": 0,
+      "inconclusive": 6,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "accuracy_on_decided": null,
+      "correctly_resolved_fraction": 0.0,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 2
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 0,
+          "Inconclusive": 4
+        }
+      }
+    },
+    "CVE-2024-50602": {
+      "total": 6,
+      "decided": 4,
+      "inconclusive": 2,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.6666666666666666,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.6666666666666666,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 2,
+          "Patched": 0,
+          "Inconclusive": 0
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 2,
+          "Inconclusive": 2
+        }
+      }
+    }
+  },
+  "by_optimization": {
+    "O1": {
+      "total": 15,
+      "decided": 4,
+      "inconclusive": 11,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.26666666666666666,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.26666666666666666,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 1,
+          "Patched": 0,
+          "Inconclusive": 4
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 3,
+          "Inconclusive": 7
+        }
+      }
+    },
+    "O2": {
+      "total": 15,
+      "decided": 4,
+      "inconclusive": 11,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.26666666666666666,
+      "accuracy_on_decided": 1.0,
+      "correctly_resolved_fraction": 0.26666666666666666,
+      "confusion": {
+        "Unpatched": {
+          "Unpatched": 1,
+          "Patched": 0,
+          "Inconclusive": 4
+        },
+        "Patched": {
+          "Unpatched": 0,
+          "Patched": 3,
+          "Inconclusive": 7
+        }
+      }
+    }
+  },
+  "abstentions": {
+    "both sides have hits": 5,
+    "neither side has any hit": 1,
+    "only partial one-sided evidence": 10,
+    "target: expected one defined symbol, found 0": 6
+  },
+  "shared_target_reference_digest_values": {
+    "sha256": 0,
+    "text_sha256": 0,
+    "library_source_sha256": 4
+  },
+  "full_function_equality_audit": {
+    "none": 24,
+    "unavailable": 6
+  },
+  "time_ms": {
+    "target_single_run_median": 10.332,
+    "target_min": 8.39,
+    "target_max": 18.953,
+    "reference_preparation_per_cve": {
+      "CVE-2022-23852": 24.299999999999997,
+      "CVE-2022-23990": 44.248000000000005,
+      "CVE-2022-25315": 22.607,
+      "CVE-2024-45490": 23.084,
+      "CVE-2024-50602": 22.598
+    }
+  },
+  "environment": {
+    "python": "3.13.9",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "capstone": "5.0.6",
+    "pyelftools": "0.32"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pairs": 30,
+  "distinct_target_files": 22,
+  "eligible": 20,
+  "metadata_bound": 0,
+  "median_sbom_bind_range_ms": 0.42975,
+  "median_metadata_lookup_ms": 0.0041
+}

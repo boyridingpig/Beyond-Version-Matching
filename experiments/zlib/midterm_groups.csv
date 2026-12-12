@@ -1,0 +1,7 @@
+group,role,files,decided,inconclusive,provenance
+"Android zlib at -O2 (Android 12, 13)",other,2,2,0,midterm slide 8 group totals
+Official releases 1.2.11 and 1.2.12,other,2,2,0,midterm slide 8 group totals
+Reference builds used for the signature,reference,4,3,1,midterm slide 8 group totals
+Official builds at -O1 and -Os (new levels),other,4,0,4,midterm slide 8 group totals
+Android zlib rebuilt at -O0 and -Os,other,2,1,1,midterm slide 8 group totals
+Android zlib with local symbols removed,other,1,0,1,midterm slide 8 group totals

@@ -1,0 +1,175 @@
+{
+  "notices": {
+    "CVE-2024-45490": {
+      "id": "USN-7000-2",
+      "url": "https://ubuntu.com/security/notices/USN-7000-2.json",
+      "published": "2024-09-17T12:19:18.833215",
+      "jammy_fixed": "2.4.7-1ubuntu0.4",
+      "named_cves": [
+        "CVE-2024-45492",
+        "CVE-2024-45491",
+        "CVE-2024-45490"
+      ]
+    },
+    "CVE-2024-50602": {
+      "id": "USN-7145-1",
+      "url": "https://ubuntu.com/security/notices/USN-7145-1.json",
+      "published": "2024-12-10T01:42:55.370010",
+      "jammy_fixed": "2.4.7-1ubuntu0.5",
+      "named_cves": [
+        "CVE-2024-50602"
+      ]
+    }
+  },
+  "packages": [
+    {
+      "package": "2.4.7-1ubuntu0.3",
+      "upstream": "2.4.7",
+      "arch": "amd64",
+      "elf_path": "./lib/x86_64-linux-gnu/libexpat.so.1.8.7",
+      "elf_sha256": "61635c7c58fe0cdae1abfdd67e6ef1f54d5d162c3a5e45465bede64ef3858e1f",
+      "deb_sha256": "35bcf2c5dafd38a4ea1838466cd7821048416071f8d37e4dec3294938ef9ae57",
+      "deb_url": "https://snapshot.ubuntu.com/ubuntu/20240901T000000Z/pool/main/e/expat/libexpat1_2.4.7-1ubuntu0.3_amd64.deb",
+      "packaging_sha256": "1699d4861946a7eadf8db8fe414ed2068dad81ea114e8ac4f2f9a41ae0139d1d",
+      "packaging_url": "https://snapshot.ubuntu.com/ubuntu/20240901T000000Z/pool/main/e/expat/expat_2.4.7-1ubuntu0.3.debian.tar.xz",
+      "inrelease_url": "https://snapshot.ubuntu.com/ubuntu/20240901T000000Z/dists/jammy-security/InRelease",
+      "inrelease_sha256": "2d0d6efa520ddcc4f0358105192ba9d70fef7d3acc29014a26425c9f6aabd131",
+      "signature": "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2024-09-01 1725148907 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C",
+      "binary_index_sha256": "9c05a67b51b9f090f6db2956c621344675bfc43b70a38893fe66747a77990d73",
+      "source_index_sha256": "ccec275aca32b337c2754c8f73be1dddc05969dae8bf167a7e1f284f14ec3511",
+      "patch_series_sha256": "048c7e230b7de151cf44c7f2b005991262aaead2634da06c1426b06b81c55a86",
+      "patches": {
+        "CVE-2024-45490": [],
+        "CVE-2024-50602": []
+      }
+    },
+    {
+      "package": "2.4.7-1ubuntu0.4",
+      "upstream": "2.4.7",
+      "arch": "amd64",
+      "elf_path": "./lib/x86_64-linux-gnu/libexpat.so.1.8.7",
+      "elf_sha256": "5a9bfa7f02613a439b574933a65b28ba5e249c2c1c2349bbbc945edc0021862d",
+      "deb_sha256": "abfcb71af89505502d6fd62bf4550be6b312a504032800d00a11cfbd86ac8476",
+      "deb_url": "https://snapshot.ubuntu.com/ubuntu/20240920T000000Z/pool/main/e/expat/libexpat1_2.4.7-1ubuntu0.4_amd64.deb",
+      "packaging_sha256": "e9e2a87f6d812adb78077bb2f8199042df8b19028f815d7bcbb07562e6b319f0",
+      "packaging_url": "https://snapshot.ubuntu.com/ubuntu/20240920T000000Z/pool/main/e/expat/expat_2.4.7-1ubuntu0.4.debian.tar.xz",
+      "inrelease_url": "https://snapshot.ubuntu.com/ubuntu/20240920T000000Z/dists/jammy-security/InRelease",
+      "inrelease_sha256": "251ed9f307530e75bf796760aac0037ef42db9f9d60dabec6bda723769a0bdbc",
+      "signature": "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2024-09-19 1726789157 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C",
+      "binary_index_sha256": "ab07ddfa58ec904ef5bb34408aba9df870625706038d83444c3f36700dfb87cd",
+      "source_index_sha256": "d41eac6e389dd814351f6177cdef80b1b5d6cbf1806b15a2f8d0b38682de2dc7",
+      "patch_series_sha256": "8aafbb425c4aec10a785a3622b6dd55af7d845d5593d89905a7b482ebcdb3983",
+      "patches": {
+        "CVE-2024-45490": [
+          {
+            "filename": "CVE-2024-45490-1.patch",
+            "sha256": "d22a512a6f4cca028ad119a4243eaf10cf903c395153722d737722a4fa86be77",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-45490-2.patch",
+            "sha256": "35667be081644e2e6ea74fae3aa3789a821af1ea832320cae17714d3f4bc1ba0",
+            "edits_library": false
+          }
+        ],
+        "CVE-2024-50602": []
+      }
+    },
+    {
+      "package": "2.4.7-1ubuntu0.5",
+      "upstream": "2.4.7",
+      "arch": "amd64",
+      "elf_path": "./lib/x86_64-linux-gnu/libexpat.so.1.8.7",
+      "elf_sha256": "91308a7b13f2d71ae49c7c284d1e5fa12ea017389982f188144e53a766530695",
+      "deb_sha256": "1e196c4bc40590476108d2cec771d1db51caad97ab22ad2e46a849f1b4d0d757",
+      "deb_url": "https://snapshot.ubuntu.com/ubuntu/20250101T000000Z/pool/main/e/expat/libexpat1_2.4.7-1ubuntu0.5_amd64.deb",
+      "packaging_sha256": "c6dbc868d0f651977427cad8682dd0570ed271fd927dd515f271ce8ba19b05cc",
+      "packaging_url": "https://snapshot.ubuntu.com/ubuntu/20250101T000000Z/pool/main/e/expat/expat_2.4.7-1ubuntu0.5.debian.tar.xz",
+      "inrelease_url": "https://snapshot.ubuntu.com/ubuntu/20250101T000000Z/dists/jammy-security/InRelease",
+      "inrelease_sha256": "c8b179015e32cfdd0b92596fd5fa7b0c5389facf5d374d93c3bbc481eb78131a",
+      "signature": "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2024-12-31 1735688746 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C",
+      "binary_index_sha256": "562363b9ec672329f31b4a05c25f321914ccfe3a05d12d36561a4abff88059df",
+      "source_index_sha256": "8b28a9557d4306d21d05071564903dad74ba7233c285bb26307db7ee21afb47a",
+      "patch_series_sha256": "002ec935c6578141239a14e5c1237d112dbce5001e279a03ff43f4e6f8db0b1a",
+      "patches": {
+        "CVE-2024-45490": [
+          {
+            "filename": "CVE-2024-45490-1.patch",
+            "sha256": "d22a512a6f4cca028ad119a4243eaf10cf903c395153722d737722a4fa86be77",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-45490-2.patch",
+            "sha256": "35667be081644e2e6ea74fae3aa3789a821af1ea832320cae17714d3f4bc1ba0",
+            "edits_library": false
+          }
+        ],
+        "CVE-2024-50602": [
+          {
+            "filename": "CVE-2024-50602-1.patch",
+            "sha256": "358e9127cd1e4f3c3efce6ea37f61acdf0b228522915ef899ad140fc9cc5db6e",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-50602-2.patch",
+            "sha256": "454f6006c8143231ca83816ae71b3ff0d25a7d9c1cbea213b030de8aea35233b",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-50602-3.patch",
+            "sha256": "a0cd26a85b40a57de483acfa457d62ad81dc4dc417ff4977b104eebed9f6cd07",
+            "edits_library": false
+          }
+        ]
+      }
+    },
+    {
+      "package": "2.4.7-1ubuntu0.9",
+      "upstream": "2.4.7",
+      "arch": "amd64",
+      "elf_path": "./lib/x86_64-linux-gnu/libexpat.so.1.8.7",
+      "elf_sha256": "683e2e41db14581194bf1f6616e95a8f02cd4ab599f0fba807e46325ec01d21f",
+      "deb_sha256": "0ee31596316d2275ab351d11290c63e7547fff0ecd7f431e56855cb7c5f18588",
+      "deb_url": "https://snapshot.ubuntu.com/ubuntu/20261001T000000Z/pool/main/e/expat/libexpat1_2.4.7-1ubuntu0.9_amd64.deb",
+      "packaging_sha256": "769abc2ab3b3a911160cc9d6fdab8d3f48de7ffa6ad969a8a8e6c08b0fcb64ce",
+      "packaging_url": "https://snapshot.ubuntu.com/ubuntu/20261001T000000Z/pool/main/e/expat/expat_2.4.7-1ubuntu0.9.debian.tar.xz",
+      "inrelease_url": "https://snapshot.ubuntu.com/ubuntu/20261001T000000Z/dists/jammy-security/InRelease",
+      "inrelease_sha256": "28175ead7a6928571d75102fb607937cf902a4ec4bc420e36982734af06f1f67",
+      "signature": "[GNUPG:] VALIDSIG F6ECB3762474EDA9D21B7022871920D1991BC93C 2026-09-30 1790786637 0 4 0 1 10 01 F6ECB3762474EDA9D21B7022871920D1991BC93C",
+      "binary_index_sha256": "f2a222546e9430c626436f3594926a1bd7bdf4a05339d0494718b65f1d8d5ead",
+      "source_index_sha256": "2ed6a76721d4fb83804e11f041adda1afff576a6f519e2b02bd49b1e0bde3f6e",
+      "patch_series_sha256": "435dea96cc399319e41b30797d9c808703de49abeeb148b6a64f9ddc4bdaabb9",
+      "patches": {
+        "CVE-2024-45490": [
+          {
+            "filename": "CVE-2024-45490-1.patch",
+            "sha256": "d22a512a6f4cca028ad119a4243eaf10cf903c395153722d737722a4fa86be77",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-45490-2.patch",
+            "sha256": "35667be081644e2e6ea74fae3aa3789a821af1ea832320cae17714d3f4bc1ba0",
+            "edits_library": false
+          }
+        ],
+        "CVE-2024-50602": [
+          {
+            "filename": "CVE-2024-50602-1.patch",
+            "sha256": "358e9127cd1e4f3c3efce6ea37f61acdf0b228522915ef899ad140fc9cc5db6e",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-50602-2.patch",
+            "sha256": "454f6006c8143231ca83816ae71b3ff0d25a7d9c1cbea213b030de8aea35233b",
+            "edits_library": true
+          },
+          {
+            "filename": "CVE-2024-50602-3.patch",
+            "sha256": "a0cd26a85b40a57de483acfa457d62ad81dc4dc417ff4977b104eebed9f6cd07",
+            "edits_library": false
+          }
+        ]
+      }
+    }
+  ]
+}

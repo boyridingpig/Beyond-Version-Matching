@@ -1,0 +1,6 @@
+cve,old_version,first_fixed_version,backport_confirmed_settings,both_sides_correct_settings,wrong_pair_settings
+CVE-2022-23852,2.4.3,2.4.4,2,0,0
+CVE-2022-23990,2.4.3,2.4.4,0,0,0
+CVE-2022-25315,2.4.4,2.4.5,0,0,0
+CVE-2024-45490,2.6.2,2.6.3,0,0,0
+CVE-2024-50602,2.6.3,2.6.4,2,2,0

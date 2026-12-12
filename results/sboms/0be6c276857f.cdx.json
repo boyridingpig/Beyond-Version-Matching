@@ -1,0 +1,27 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:9c20b4c8-d3e1-58ae-b38f-4eb113ee2e41",
+  "components": [
+    {
+      "bom-ref": "sha256:81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851",
+      "type": "library",
+      "name": "libexpat",
+      "version": "2.6.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "builds/targets/0be6c276857f/libexpat.so"
+          }
+        ]
+      }
+    }
+  ]
+}

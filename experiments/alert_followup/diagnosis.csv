@@ -1,0 +1,15 @@
+sample_id,cve,target_sha256,state,gold,target_opt,old_verdict,function,failure,frozen_reason,reference_regions,old_regions_with_hits,repaired_regions_with_hits
+bdb1c30cc28a,CVE-2022-23852,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,A,Unpatched,O1,Inconclusive,XML_GetBuffer,conflicting_windows,incomplete or conflicting local evidence,4,2,2
+86c3ae4659a6,CVE-2022-23852,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,A,Unpatched,O2,Inconclusive,XML_GetBuffer,conflicting_windows,incomplete or conflicting local evidence,4,3,1
+493de722b8bd,CVE-2022-23990,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,A,Unpatched,O1,Inconclusive,doProlog,no_windows,incomplete or conflicting local evidence,8,0,0
+b66699cc1834,CVE-2022-23990,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,A,Unpatched,O2,Inconclusive,doProlog,conflicting_windows,incomplete or conflicting local evidence,8,1,2
+ed85773a5be3,CVE-2022-23990,0ed3b513eabfb9a4777c4a9905f636a799a93dd25331bf024b2cc3bb10102ace,B,Patched,O1,Inconclusive,doProlog,partial_repair_only,incomplete or conflicting local evidence,8,0,1
+98208c65ed6d,CVE-2022-23990,9665e5cf125f5ccd93213fbe7b4f469fc6b303b943dadf14ff10a5a0bf93147d,B,Patched,O2,Inconclusive,doProlog,partial_repair_only,incomplete or conflicting local evidence,8,0,3
+afca57f24af0,CVE-2022-25315,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,A,Unpatched,O1,Inconclusive,storeRawNames,target_symbol_absent,"target: expected one defined symbol, found 0",,,
+68c66d6c08e2,CVE-2022-25315,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,A,Unpatched,O2,Inconclusive,storeRawNames,target_symbol_absent,"target: expected one defined symbol, found 0",,,
+2b9323e8da7b,CVE-2022-25315,45f4b5319e8a22b2882437ef9292e0f3f679289af5cf3859bb236ad03e3e10cc,B,Patched,O1,Inconclusive,storeRawNames,target_symbol_absent,"target: expected one defined symbol, found 0",,,
+cb5878ec4404,CVE-2022-25315,d44fcb386d2fc79a333cb73d0953f08ce8cc8a45c6de3dcee0c77daaf6db6712,B,Patched,O2,Inconclusive,storeRawNames,target_symbol_absent,"target: expected one defined symbol, found 0",,,
+69bfbfd3ec1a,CVE-2024-45490,f14a91ea82ebefcac961f646efd72261027b463d290f710afa63e1f7307769fe,A,Unpatched,O1,Inconclusive,XML_ParseBuffer,conflicting_windows,incomplete or conflicting local evidence,5,3,1
+0be6c276857f,CVE-2024-45490,81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851,A,Unpatched,O2,Inconclusive,XML_ParseBuffer,conflicting_windows,incomplete or conflicting local evidence,5,3,1
+f91bb813ed61,CVE-2024-45490,98c15c3fae799b875bacd6186786feacd69da2c28178cef9279685eb875da0ec,B,Patched,O1,Inconclusive,XML_ParseBuffer,partial_repair_only,incomplete or conflicting local evidence,5,0,1
+d4d81320a5e5,CVE-2024-45490,58d6f55c58a4abba79242859292bdd62aeb3b2837e2150da52b7d42ba0fcd1a1,B,Patched,O2,Inconclusive,XML_ParseBuffer,partial_repair_only,incomplete or conflicting local evidence,5,0,1

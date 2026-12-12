@@ -1,0 +1,7 @@
+sample_id,cve,opt,sha256,target_has_variable_debug,companion_has_variable_debug,function_located,whole_normalized_function_identity,semantic_certificate
+493de722b8bd,CVE-2022-23990,O1,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,0,0,1,none,not established
+98208c65ed6d,CVE-2022-23990,O2,9665e5cf125f5ccd93213fbe7b4f469fc6b303b943dadf14ff10a5a0bf93147d,0,0,1,none,not established
+b4ab854c9133,CVE-2022-23990,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,0,0,1,none,not established
+b66699cc1834,CVE-2022-23990,O2,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,0,0,1,none,not established
+ed85773a5be3,CVE-2022-23990,O1,0ed3b513eabfb9a4777c4a9905f636a799a93dd25331bf024b2cc3bb10102ace,0,0,1,none,not established
+eff3d4a7e54b,CVE-2022-23990,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,0,0,1,none,not established

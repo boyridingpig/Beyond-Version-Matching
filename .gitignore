@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+validation/.deps/
+data/upstream.git/
+experiments/ubuntu/archive/

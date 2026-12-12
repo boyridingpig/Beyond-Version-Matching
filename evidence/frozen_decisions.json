@@ -1,0 +1,48 @@
+{
+  "sha256": "58997457e3c6ab5d8097c40d047aaa2a680474d263b143ad85e5005804925d55",
+  "fields": [
+    "sample_id",
+    "cve",
+    "sha256",
+    "observed_version",
+    "candidate",
+    "metadata_state",
+    "binary_evidence",
+    "binary_action"
+  ],
+  "policy_comparison": [
+    {
+      "policy": "version",
+      "eligible": "20",
+      "false_alerts": "10",
+      "false_alerts_closed": "0",
+      "truly_unpatched": "10",
+      "unpatched_incorrectly_closed": "0",
+      "unpatched_confirmed": "0",
+      "unresolved_open": "20",
+      "total_open": "20"
+    },
+    {
+      "policy": "version_metadata",
+      "eligible": "20",
+      "false_alerts": "10",
+      "false_alerts_closed": "0",
+      "truly_unpatched": "10",
+      "unpatched_incorrectly_closed": "0",
+      "unpatched_confirmed": "0",
+      "unresolved_open": "20",
+      "total_open": "20"
+    },
+    {
+      "policy": "version_metadata_binary",
+      "eligible": "20",
+      "false_alerts": "10",
+      "false_alerts_closed": "4",
+      "truly_unpatched": "10",
+      "unpatched_incorrectly_closed": "0",
+      "unpatched_confirmed": "2",
+      "unresolved_open": "14",
+      "total_open": "16"
+    }
+  ]
+}

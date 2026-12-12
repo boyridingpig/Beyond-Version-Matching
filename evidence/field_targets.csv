@@ -1,0 +1,3 @@
+sample_id,cve,sha256,path
+AAOS-VNDK33,CVE-2024-45490,758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f,data/aaos-vndk33-arm64/libexpat.so
+AAOS-VNDK33,CVE-2024-50602,758e14742456492af7e9612f15fb6be5c1252931590ca8b0882fdefd5937601f,data/aaos-vndk33-arm64/libexpat.so

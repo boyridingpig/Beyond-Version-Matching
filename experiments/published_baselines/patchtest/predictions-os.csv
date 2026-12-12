@@ -1,0 +1,61 @@
+sample_id,cve,opt,sha256,locator,function,prediction,outcome,author_decision,target_blocks,unresolved_indirect_branches
+0be6c276857f,CVE-2024-45490,O2,81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851,stripped,XML_ParseBuffer,unpatched,decision,V 0.342781195413/0.300478567367 20/20,33,0
+0be6c276857f,CVE-2024-45490,O2,81aff05cc08e4cbb6abce402bd4130d04d5714ffd3c6ddf3cf1d4a37df345851,companion,XML_ParseBuffer,unpatched,decision,V 0.342781195413/0.300478567367 20/20,33,0
+107e2cea9c67,CVE-2024-50602,O2,d3d508e66acba906cf5a736bfba29c44c92aaa7550d5d0078ccee08566ea4427,stripped,XML_StopParser,fixed,decision,P 0.345075757576/0.746153846154 7/4,16,0
+107e2cea9c67,CVE-2024-50602,O2,d3d508e66acba906cf5a736bfba29c44c92aaa7550d5d0078ccee08566ea4427,companion,XML_StopParser,fixed,decision,P 0.345075757576/0.746153846154 7/4,16,0
+12d9fbb17440,CVE-2024-50602,O2,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,stripped,XML_StopParser,unpatched,decision,V 0.690151515152/0.313675213675 3/5,14,0
+12d9fbb17440,CVE-2024-50602,O2,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,companion,XML_StopParser,unpatched,decision,V 0.690151515152/0.313675213675 3/5,14,0
+12f0e25e304e,CVE-2024-50602,O1,583585df74756e7f8c988f22f4079637ea3c63c7ade0e99260bf58fced7ce83e,stripped,XML_StopParser,fixed,decision,P 0.345075757576/0.746153846154 7/4,16,0
+12f0e25e304e,CVE-2024-50602,O1,583585df74756e7f8c988f22f4079637ea3c63c7ade0e99260bf58fced7ce83e,companion,XML_StopParser,fixed,decision,P 0.345075757576/0.746153846154 7/4,16,0
+2b9323e8da7b,CVE-2022-25315,O1,45f4b5319e8a22b2882437ef9292e0f3f679289af5cf3859bb236ad03e3e10cc,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+2b9323e8da7b,CVE-2022-25315,O1,45f4b5319e8a22b2882437ef9292e0f3f679289af5cf3859bb236ad03e3e10cc,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+42d6ff1e41e5,CVE-2022-23852,O2,1fad6ff00dc8151132c1a013ec6b45469bf465c9ff7dd9e1a537a5e89feef630,stripped,XML_GetBuffer,unpatched,decision,V 0.119502719503/0.0931415806416 37/37,54,0
+42d6ff1e41e5,CVE-2022-23852,O2,1fad6ff00dc8151132c1a013ec6b45469bf465c9ff7dd9e1a537a5e89feef630,companion,XML_GetBuffer,unpatched,decision,V 0.119502719503/0.0931415806416 37/37,54,0
+43e3032e28b0,CVE-2022-23852,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,stripped,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,57,0
+43e3032e28b0,CVE-2022-23852,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,companion,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,57,0
+483536de20bc,CVE-2022-25315,O2,b89d858a298ba6a903c12b84d1362f72d9bcfaf6c9bc7b6b98fa44e81d5ba101,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+483536de20bc,CVE-2022-25315,O2,b89d858a298ba6a903c12b84d1362f72d9bcfaf6c9bc7b6b98fa44e81d5ba101,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+493de722b8bd,CVE-2022-23990,O1,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,stripped,doProlog,indeterminate,target_function_unlocated,,,
+493de722b8bd,CVE-2022-23990,O1,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,companion,doProlog,indeterminate,engine_abstention,NA too much diff,552,1
+5c0fdbd4ba9a,CVE-2024-50602,O1,3ffc168dae4c1240c9b3d2d60439b750d8b842207c4cb1d86ec0636b2ed2ed04,stripped,XML_StopParser,fixed,decision,P 0.349242424242/0.374038461538 12/11,19,0
+5c0fdbd4ba9a,CVE-2024-50602,O1,3ffc168dae4c1240c9b3d2d60439b750d8b842207c4cb1d86ec0636b2ed2ed04,companion,XML_StopParser,fixed,decision,P 0.349242424242/0.374038461538 12/11,19,0
+68c66d6c08e2,CVE-2022-25315,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+68c66d6c08e2,CVE-2022-25315,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+69bfbfd3ec1a,CVE-2024-45490,O1,f14a91ea82ebefcac961f646efd72261027b463d290f710afa63e1f7307769fe,stripped,XML_ParseBuffer,unpatched,decision,V 0.311092726543/0.276124583141 26/26,36,0
+69bfbfd3ec1a,CVE-2024-45490,O1,f14a91ea82ebefcac961f646efd72261027b463d290f710afa63e1f7307769fe,companion,XML_ParseBuffer,unpatched,decision,V 0.311092726543/0.276124583141 26/26,36,0
+6a07424d15fc,CVE-2022-25315,O1,7013ef328fdccc7dbacf7ffafd1da02b0baf1daa86aa5c557adbf9d208de9c6c,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+6a07424d15fc,CVE-2022-25315,O1,7013ef328fdccc7dbacf7ffafd1da02b0baf1daa86aa5c557adbf9d208de9c6c,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+730014a4c634,CVE-2022-23852,O1,9ea0eaa08fa010e854fdac9d06a2ca6d31cd222edabf113e3bb4d35b69839f06,stripped,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,57,0
+730014a4c634,CVE-2022-23852,O1,9ea0eaa08fa010e854fdac9d06a2ca6d31cd222edabf113e3bb4d35b69839f06,companion,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,57,0
+86c3ae4659a6,CVE-2022-23852,O2,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,stripped,XML_GetBuffer,unpatched,decision,V 0.10431380214/0.0998237714706 37/37,53,0
+86c3ae4659a6,CVE-2022-23852,O2,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,companion,XML_GetBuffer,unpatched,decision,V 0.10431380214/0.0998237714706 37/37,53,0
+98208c65ed6d,CVE-2022-23990,O2,9665e5cf125f5ccd93213fbe7b4f469fc6b303b943dadf14ff10a5a0bf93147d,stripped,doProlog,indeterminate,target_function_unlocated,,,
+98208c65ed6d,CVE-2022-23990,O2,9665e5cf125f5ccd93213fbe7b4f469fc6b303b943dadf14ff10a5a0bf93147d,companion,doProlog,indeterminate,engine_abstention,NA too much diff,610,1
+9c70a0ef733c,CVE-2024-50602,O1,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,stripped,XML_StopParser,unpatched,decision,V 0.690151515152/0.313675213675 3/5,14,0
+9c70a0ef733c,CVE-2024-50602,O1,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,companion,XML_StopParser,unpatched,decision,V 0.690151515152/0.313675213675 3/5,14,0
+afca57f24af0,CVE-2022-25315,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+afca57f24af0,CVE-2022-25315,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+b4ab854c9133,CVE-2022-23990,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,stripped,doProlog,indeterminate,target_function_unlocated,,,
+b4ab854c9133,CVE-2022-23990,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,companion,doProlog,indeterminate,engine_abstention,NA too much diff,610,1
+b66699cc1834,CVE-2022-23990,O2,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,stripped,doProlog,indeterminate,target_function_unlocated,,,
+b66699cc1834,CVE-2022-23990,O2,0139b3d574b95815022749ac1a159b12b186b9f220063054093ec081b0eeec49,companion,doProlog,indeterminate,engine_abstention,NA too much diff,609,1
+bdb1c30cc28a,CVE-2022-23852,O1,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,stripped,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,56,0
+bdb1c30cc28a,CVE-2022-23852,O1,97c223ee7acbe66778b74553dc5ce3ff378e2a296d76b34de6040109157f17bc,companion,XML_GetBuffer,indeterminate,engine_abstention,NA too much diff,56,0
+cb5878ec4404,CVE-2022-25315,O2,d44fcb386d2fc79a333cb73d0953f08ce8cc8a45c6de3dcee0c77daaf6db6712,stripped,storeRawNames,indeterminate,target_function_unlocated,,,
+cb5878ec4404,CVE-2022-25315,O2,d44fcb386d2fc79a333cb73d0953f08ce8cc8a45c6de3dcee0c77daaf6db6712,companion,storeRawNames,indeterminate,target_function_unlocated,,,
+d4d81320a5e5,CVE-2024-45490,O2,58d6f55c58a4abba79242859292bdd62aeb3b2837e2150da52b7d42ba0fcd1a1,stripped,XML_ParseBuffer,fixed,decision,P 0.304802259887/0.390254949437 21/20,35,0
+d4d81320a5e5,CVE-2024-45490,O2,58d6f55c58a4abba79242859292bdd62aeb3b2837e2150da52b7d42ba0fcd1a1,companion,XML_ParseBuffer,fixed,decision,P 0.304802259887/0.390254949437 21/20,35,0
+d53f4f2d2516,CVE-2022-23852,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,stripped,XML_GetBuffer,unpatched,decision,V 0.119502719503/0.0931415806416 37/37,54,0
+d53f4f2d2516,CVE-2022-23852,O2,8bdcfcabc27c162c01d32886cb57fdc1e1903ba660460a9e7bb35a8dfa8b7137,companion,XML_GetBuffer,unpatched,decision,V 0.119502719503/0.0931415806416 37/37,54,0
+dbd412535431,CVE-2024-50602,O2,c164ed823ce13cc3f86e77b4292c860d63f6542e740d2cecce42356571f5859e,stripped,XML_StopParser,fixed,decision,P 0.349242424242/0.374038461538 12/11,19,0
+dbd412535431,CVE-2024-50602,O2,c164ed823ce13cc3f86e77b4292c860d63f6542e740d2cecce42356571f5859e,companion,XML_StopParser,fixed,decision,P 0.349242424242/0.374038461538 12/11,19,0
+e0abc9dbe5fc,CVE-2024-45490,O2,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,stripped,XML_ParseBuffer,fixed,decision,P 0.304802259887/0.390254949437 21/20,35,0
+e0abc9dbe5fc,CVE-2024-45490,O2,0b9cb7357d07243339cf5f8a95a668d2d9c71b862cea23940edb49fcb754e3c4,companion,XML_ParseBuffer,fixed,decision,P 0.304802259887/0.390254949437 21/20,35,0
+ed85773a5be3,CVE-2022-23990,O1,0ed3b513eabfb9a4777c4a9905f636a799a93dd25331bf024b2cc3bb10102ace,stripped,doProlog,indeterminate,target_function_unlocated,,,
+ed85773a5be3,CVE-2022-23990,O1,0ed3b513eabfb9a4777c4a9905f636a799a93dd25331bf024b2cc3bb10102ace,companion,doProlog,indeterminate,engine_abstention,NA too much diff,554,1
+eff3d4a7e54b,CVE-2022-23990,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,stripped,doProlog,indeterminate,target_function_unlocated,,,
+eff3d4a7e54b,CVE-2022-23990,O1,c41de63c8c7f16d46b355132b85c3e8b5ce1997ec72876e0866be480398ea6f6,companion,doProlog,indeterminate,engine_abstention,NA too much diff,554,1
+f91bb813ed61,CVE-2024-45490,O1,98c15c3fae799b875bacd6186786feacd69da2c28178cef9279685eb875da0ec,stripped,XML_ParseBuffer,fixed,decision,P 0.279109546408/0.296931824386 28/27,38,0
+f91bb813ed61,CVE-2024-45490,O1,98c15c3fae799b875bacd6186786feacd69da2c28178cef9279685eb875da0ec,companion,XML_ParseBuffer,fixed,decision,P 0.279109546408/0.296931824386 28/27,38,0
+fc73d19b2db9,CVE-2024-45490,O1,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,stripped,XML_ParseBuffer,fixed,decision,P 0.279109546408/0.296931824386 28/27,38,0
+fc73d19b2db9,CVE-2024-45490,O1,4f4ecef251362055368ec46d21faf1cae5bc2311ec1bbcd85b51e6bb3ae9c4e9,companion,XML_ParseBuffer,fixed,decision,P 0.279109546408/0.296931824386 28/27,38,0

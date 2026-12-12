@@ -1,0 +1,7 @@
+cve,opt,side,source_commit,archived_text_sha256,full_dwarf_text_equal,variable_dies,distinct_type_sizes,dwarf_type_encoding,dies_with_location,location_entries,dwarf_location_form
+CVE-2022-23990,Os,pre,5f100ffa78b74da8020b71d1582a8979193c1359,8033145d6dd5c988b7725481c8a938fae437380152236ad7ab8502c426e991d7,1,1,4,5,1,1,range list
+CVE-2022-23990,Os,fix,ede41d1e186ed2aba88a06e84cac839b770af3a1,3cd59a67d0ff3efef5bad084a5fd99f5b9171a166a18a4ae41551e27295253fe,1,1,8,7,1,1,range list
+CVE-2022-23990,O1,pre,5f100ffa78b74da8020b71d1582a8979193c1359,c7ac8ac957e3a5928b9edd885c92d43433f0a7bbed7cfe06caa8f9df7ce49aea,1,1,4,5,1,1,range list
+CVE-2022-23990,O1,fix,ede41d1e186ed2aba88a06e84cac839b770af3a1,241f12c66db0eb8baf2b0883c9445dfa4f937def67bf9d482893bedccbca4186,1,1,8,7,1,1,range list
+CVE-2022-23990,O2,pre,5f100ffa78b74da8020b71d1582a8979193c1359,bbbc316cd2ac9ac0fe5cf69a163e0c50a551183885a60c5f260913f2e76376d4,1,1,4,5,1,1,range list
+CVE-2022-23990,O2,fix,ede41d1e186ed2aba88a06e84cac839b770af3a1,72231770edd1d8d6a628206c4d6639a8ab0b5f187672d6b1eeab6bd85fa7e8fb,1,1,8,7,1,1,range list

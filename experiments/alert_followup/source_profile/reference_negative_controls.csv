@@ -1,0 +1,11 @@
+cve,reference_opt,old_reference_would_close,missing_fix,duplicate_old,duplicate_fix
+CVE-2022-23852,O1,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2022-23852,O2,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2022-23990,O1,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2022-23990,O2,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2022-25315,O1,False,missing paired reference,a required file or reference function lacks line mapping,a required file or reference function lacks line mapping
+CVE-2022-25315,O2,False,missing paired reference,a required file or reference function lacks line mapping,a required file or reference function lacks line mapping
+CVE-2024-45490,O1,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2024-45490,O2,False,missing paired reference,before and after normalized functions indistinguishable,before and after normalized functions indistinguishable
+CVE-2024-50602,O1,False,missing paired reference,a required file or reference function lacks line mapping,a required file or reference function lacks line mapping
+CVE-2024-50602,O2,False,missing paired reference,a required file or reference function lacks line mapping,a required file or reference function lacks line mapping
